@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-09",
+  "app_build": "8",
+  "device_hardware": "iPhone17,1",
+  "os_version": "27.2.1",
+  "scope": "Three single-sample AUTO functional checks; not performance evaluation",
+  "status": "BASIC_FUNCTIONAL_CHECKS_PASSED",
+  "profile_sha256": "e203cb0d6bae621af87fd4fe75eee2938430b0d79d34748545c43e3f6898bc08",
+  "input": "bundled original Hello PNG; outside calibration byte-size range",
+  "runs": [
+    {
+      "scenario": "server_timeout",
+      "recorded_at_utc": "2026-12-09T11:11:55Z",
+      "selected": "S0",
+      "actual_mode": "S0",
+      "status": "SUCCESS",
+      "decision_ms": 10959.665999980643,
+      "pipeline_duration_ms": 654.4163334183395,
+      "total_to_result_ms": 11621.969958301634,
+      "health_samples_ms": [],
+      "pipeline_upload_body_bytes": 0,
+      "decision_sha256": "00b92e2c9033a77d411c5ae825c28cc8ff53c826808f68c9cf653053ca99d31d",
+      "pipeline_log_sha256": "a79248e8195bc6eea4188b3086922254b2b1b0bba267dbaa7437c565bfaa99af",
+      "checks": "decision/formula/task_id/input/models/stages/network/timing/device_states passed"
+    },
+    {
+      "scenario": "no_server_address",
+      "recorded_at_utc": "2026-12-09T11:14:35Z",
+      "selected": "S0",
+      "actual_mode": "S0",
+      "status": "SUCCESS",
+      "decision_ms": 795.3934997785836,
+      "pipeline_duration_ms": 471.65791667066514,
+      "total_to_result_ms": 1276.2222499586642,
+      "health_samples_ms": [],
+      "pipeline_upload_body_bytes": 0,
+      "decision_sha256": "2efd6311826a7ff61a8c993bc3f35e2bba120ace87dacd522f7033a872a0ecbe",
+      "pipeline_log_sha256": "663868dce5ccf67cfd22926d351893b076923180380f8e92989c9dd6300a83a6",
+      "checks": "decision/formula/task_id/input/models/stages/network/timing/device_states passed"
+    },
+    {
+      "scenario": "server_reachable",
+      "recorded_at_utc": "2026-12-09T11:15:03Z",
+      "selected": "S3",
+      "actual_mode": "S3",
+      "status": "SUCCESS",
+      "decision_ms": 730.604249984026,
+      "pipeline_duration_ms": 503.50291677750647,
+      "total_to_result_ms": 1255.6391248945147,
+      "health_samples_ms": [
+        17.755875131115317,
+        10.60208328999579,
+        9.186625014990568
+      ],
+      "pipeline_upload_body_bytes": 10665,
+      "decision_sha256": "5335656332a37ba94c8115aeb77a932b2c52b496ffdce176e93c3b6c2ca089d5",
+      "pipeline_log_sha256": "c5ea27291eaecf27e511269bf08d4c5b81710c500223fe39c10cea8188b8f6cd",
+      "checks": "decision/formula/task_id/input/models/stages/network/timing/device_states passed"
+    }
+  ],
+  "all_before_after_states": "active/nominal/not low-power",
+  "post_selection_execution_failure_tested": false,
+  "physical_airplane_mode_tested": false,
+  "model_mismatch_on_device_tested": false,
+  "speedup_validated": false,
+  "held_out_evaluation_used": false,
+  "limitations": [
+    "Timeout run still sent health requests before choosing S0; zero pipeline payload does not mean no network activity for AUTO as a whole.",
+    "No-server-address run does not prove physical disconnection.",
+    "All three runs used the same small functional sample; no latency superiority or translation accuracy conclusion.",
+    "USB connected; physical HTTP path not independently identified.",
+    "Per-task selection only; no mid-pipeline migration."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "version": "auto-health-ratio-dev-v1",
+  "source_phase": "pilot",
+  "source_batch": "iphone16-independent-cal-pilot-20261208-05",
+  "source_sha256": "6a4dddcbfb31324b284d6f19a93f86ee65273cbee47fbc523bf96cd47442e462",
+  "hardware": "iPhone17,1",
+  "environment": "ios-physical-device-27.2.1",
+  "model": {
+    "decoding": "greedy-no-cache-128-v1",
+    "ocr": "rapidocr-onnxruntime-1.4.4",
+    "ocr_manifest_sha256": "ed9e91e088a9cc5a2a9e1408bd41614ff28afc685212fda2a1cfb5793d74639b",
+    "preprocess": "exif-rgb-max1600-png-v1",
+    "translation": "Xenova/opus-mt-en-zh@046f55a",
+    "translation_execution": "cpu-unfused-deterministic-v1",
+    "translation_manifest_sha256": "63909f657650eb48451b76daf24b3f9ff9209b2f6f4fe45fbf9af3212c5fd9e1"
+  },
+  "plans": {
+    "S0": {
+      "outside_http_ms": 1376.5950417146087,
+      "server_ms": 0.0,
+      "request_residual_ms": 0.0,
+      "reference_health_ms": 0.0
+    },
+    "S1": {
+      "outside_http_ms": 72.94691645074636,
+      "server_ms": 1076.0484999999999,
+      "request_residual_ms": 67.44391676811125,
+      "reference_health_ms": 163.83037494961172
+    },
+    "S2": {
+      "outside_http_ms": 494.30954188574106,
+      "server_ms": 800.3199999999999,
+      "request_residual_ms": 19.439041626475728,
+      "reference_health_ms": 104.45079149212688
+    },
+    "S3": {
+      "outside_http_ms": 0.9638334158807993,
+      "server_ms": 1076.923,
+      "request_residual_ms": 39.325104139231144,
+      "reference_health_ms": 202.6464167283848
+    }
+  },
+  "input_min": 53952,
+  "input_max": 551539,
+  "calibration_inputs": {
+    "ind26-n02": "9c4dfa1da36ff2567471a73029579210fdeb51607617f4be7832b8fa788c2d86",
+    "ind26-n03": "80b15d0149d0c4036d3e868e501002a3cfb507c0a2ffae1ae317e052ecd95e3a",
+    "ind26-n06": "01fddeb83bdc9359942839ea9926dfc3d5656f40ea1f91ba501b24a46c347162",
+    "ind26-n17": "e709dca89179269b47979849d8fbab30d60638b087495179f91ee581c418dea8",
+    "ind26-n18": "78809b5b9baf0a0075e392724366af37d1b5cc59c245cb5c585ac343a8b9f750",
+    "ind26-n20": "7d20b6e9120246b54225f859544ea854972be6da59582fa7e45877733bd006d5",
+    "ind26-n21": "331897422f49a13a3c7ceb9d90dbabfcee2e7e54fa584684d891901b6eb64617",
+    "ind26-n25": "e86214712cd995816ee5f7698a7daf1596f018774fbb6f2939bc066300cf7f2d",
+    "ind26-n29": "0b04cf08344addad27abb4d3463c6ef883fd4ce8fb8e29527591c3979769e204",
+    "ind26-n34": "f9aa8daaa88f81a8ffb831fa8a23bf94ccc09f8b44b8b57f44602bd4d7efca51"
+  },
+  "limitations": "Development median prior, conditional on successful runs. Health ratio is a heuristic, not bandwidth. No generalization or speedup claim."
+}

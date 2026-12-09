@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-09",
+  "app_build": "8",
+  "device_hardware": "iPhone17,1",
+  "os_version": "27.2.1",
+  "signed_release_build": "passed",
+  "installation": "passed",
+  "launch": "passed",
+  "auto_functional_acceptance": "blocked_before_inference",
+  "attempts": [
+    {
+      "recorded_at_utc": "2026-12-09T09:14:14Z",
+      "status": "ERROR",
+      "error": "AUTO 需要应用在前台、正常温度且关闭低电量模式。",
+      "total_to_error_ms": 8.664666675031185,
+      "decision_sha256": "3d3cf5d6f8922e1d9362099c809d4042d4b0fd849ed6faeee3e0d8077facc3b3"
+    },
+    {
+      "recorded_at_utc": "2026-12-09T09:15:50Z",
+      "status": "ERROR",
+      "error": "AUTO 状态不满足：前台=true，温度=1（需 0），低电量模式=false。",
+      "total_to_error_ms": 7.542541716247797,
+      "before_thermal_state": 1,
+      "after_thermal_state": 1,
+      "before_application_state": 0,
+      "after_application_state": 0,
+      "before_low_power_mode": false,
+      "after_low_power_mode": false,
+      "decision_sha256": "cfcaabf160dddc4f5a36ba876c72e65b899cf906a0f5ea8077908eac4a211c7b"
+    }
+  ],
+  "selected_plans": 0,
+  "inference_runs": 0,
+  "cause": "Second attempt confirms thermal fair (1), foreground active (0), low power false; first attempt lacked detailed state fields.",
+  "user_requested_pause": true,
+  "real_device_auto_validated": false,
+  "speedup_validated": false,
+  "app_executable_sha256": "d9ac962059e4ee6ab7039a023ff6b27434d5ee526b71150620e5435d16753ac5",
+  "source_sha256": {
+    "ios/PhotoTranslationLab/AutoRunView.swift": "7e21b1d67e06ee8eb7fc7f0b2aa3eb8b856d309a0c849fa761b227282f82039b",
+    "ios/PhotoTranslationLab/PhotoTranslationLabApp.swift": "7db3b8d98bac1939e6e4447d9a4527b009fc8ea8a9b4e1f4a78b7f5e91c3d2f3"
+  },
+  "next": "After user resumes and device cools, run single Hello tasks for online, no-server and unavailable-server cases. Do not launch 400-run experiment."
+}

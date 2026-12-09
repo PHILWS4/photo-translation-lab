@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-09",
+  "kind": "local_development_validation",
+  "app_version": "0.3.0",
+  "app_build": "8",
+  "policy": "auto-health-ratio-dev-v1",
+  "profile_sha256": "e203cb0d6bae621af87fd4fe75eee2938430b0d79d34748545c43e3f6898bc08",
+  "source_batch": "iphone16-independent-cal-pilot-20261208-05",
+  "source_phase": "pilot",
+  "python_tests_passed": 74,
+  "swift_policy_checks": "passed: synthetic scenarios only",
+  "ios_release_unsigned_build": "passed",
+  "bundled_profile_matches_source": true,
+  "fixed_model_checks": "passed",
+  "hello_sample_bundle_check": "passed",
+  "real_device_auto_validated": false,
+  "installed_on_phone": false,
+  "speedup_validated": false,
+  "report_updated": false,
+  "github_pushed": false,
+  "limitations": [
+    "Health-ratio heuristic; not bandwidth estimation",
+    "Prior from 40 pilot records, excluding warmup; no held-out AUTO evaluation",
+    "Profile limited to iPhone17,1 / iOS 27.2.1",
+    "Server hardware/load not verified by model health identity",
+    "Per-request selection; no migration during pipeline execution"
+  ]
+}

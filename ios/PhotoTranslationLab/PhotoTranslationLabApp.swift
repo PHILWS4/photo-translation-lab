@@ -24,6 +24,11 @@ struct ContentView: View {
     private let runner = PipelineRunner()
     private var automatedLinkProbe: Bool { ProcessInfo.processInfo.arguments.contains("--probe-address") }
 
+    private var autoCheckAddress: String? {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "--auto-check-address"), i + 1 < args.count else { return nil }
+        return args[i + 1] == "none" ? "" : args[i + 1]
+    }
 
     private var environment: String {
         #if targetEnvironment(simulator)
@@ -35,6 +40,9 @@ struct ContentView: View {
     var body: some View {
         NavigationStack {
             Form {
+                if let autoCheckAddress {
+                    AutoRunView(busy: $busy, imageData: imageData, address: autoCheckAddress, environment: environment, deviceLabel: deviceLabel, output: $output, message: $message)
+                }
                 // Keep the automated probe visible: Form may defer offscreen section tasks.
                 if automatedLinkProbe {
                     LinkProbeView(busy: $busy, serverAddress: address, environment: environment)
@@ -106,6 +114,9 @@ struct ContentView: View {
                         HStack { if busy { ProgressView() }; Text(busy ? "处理中，请等待" : "开始识别并翻译") }
                     }.disabled(busy || imageData == nil || !mode.available)
                 }.disabled(busy)
+                if autoCheckAddress == nil {
+                    AutoRunView(busy: $busy, imageData: imageData, address: address, environment: environment, deviceLabel: deviceLabel, output: $output, message: $message)
+                }
                 Section("状态") { Text(message).textSelection(.enabled) }
                 if let output {
                     Section("识别与翻译") {
