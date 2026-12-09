@@ -1,0 +1,12 @@
+{
+  "provenance": {"kind": "synthetic_fixture", "note": "Arithmetic demonstration only; not measured phone or network data"},
+  "decision_ms": 3,
+  "availability": {"local_ocr": true, "local_translation": true, "server_ready": true, "server_model_match": true},
+  "stage_ms": {"client": {"P": 10, "O": 100, "C": 1, "T": 500}, "server": {"P": 5, "O": 50, "C": 1, "T": 100}},
+  "network": {"up_Bps": 1000000, "down_Bps": 1000000, "rtt_ms": 20, "queue_ms": 7, "health_ms": 10},
+  "payloads": {
+    "S1": {"up_bytes": 2000000, "down_bytes": 1000, "codec_ms": 2},
+    "S2": {"up_bytes": 1000, "down_bytes": 1000, "codec_ms": 2},
+    "S3": {"up_bytes": 1000000, "down_bytes": 1000, "codec_ms": 2}
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "kind": "content_feature_development_comparison_not_auto",
+  "feature_file_sha256": "4546ec536a64abc3c3008708fe2d838889faf5a59da73dfc524a5dcc7a875192",
+  "batches": [
+    {
+      "batch": "iphone16",
+      "source_trials_sha256": "dac9ea858032f6e53112f4f1f0a71906b006bfa5ad09c9035ed299dbf9d4c7e3",
+      "compared_image_plan_cells": 16,
+      "median_compute_relative_error": 2.6724931839144794,
+      "max_compute_relative_error": 8.178206004861245,
+      "mean_compute_absolute_error_ms": 3394.7003658749522,
+      "mean_absolute_stage_error_ms": {
+        "P": 25.626352857874007,
+        "O": 698.8880703099195,
+        "C": 0.0017200452210381627,
+        "T": 2693.0043450446747
+      },
+      "translation_fraction_of_summed_absolute_stage_errors": 0.7879994733894382
+    },
+    {
+      "batch": "iphone15-baseline",
+      "source_trials_sha256": "bfcff319df14ded1355aceef3626d005e509049a6bccb9880a1c62767a46b5f2",
+      "compared_image_plan_cells": 16,
+      "median_compute_relative_error": 2.6600047355583465,
+      "max_compute_relative_error": 8.78598861046107,
+      "mean_compute_absolute_error_ms": 3476.3032747508187,
+      "mean_absolute_stage_error_ms": {
+        "P": 25.04922916490934,
+        "O": 733.7245013085708,
+        "C": 0.0022382827737019396,
+        "T": 2741.4607291655284
+      },
+      "translation_fraction_of_summed_absolute_stage_errors": 0.7832215263594126
+    },
+    {
+      "batch": "iphone15-expanded",
+      "source_trials_sha256": "173bd75999c88cffd66c98b38ac0488e66ab42e6ba2d81872cdebca6fb1e9f05",
+      "compared_image_plan_cells": 32,
+      "median_compute_relative_error": 0.157822478986835,
+      "max_compute_relative_error": 2.0040494461220106,
+      "mean_compute_absolute_error_ms": 229.39961263647885,
+      "mean_absolute_stage_error_ms": {
+        "P": 31.99076953109569,
+        "O": 113.57014518413875,
+        "C": 0.00023567827156512067,
+        "T": 177.53303776258966
+      },
+      "translation_fraction_of_summed_absolute_stage_errors": 0.5494776578179073
+    }
+  ],
+  "limitations": [
+    "Mac features extracted from 13 hash-matched historical inputs; real-image feature extraction not yet checked on phone",
+    "Fixed equal-zscore 9-feature 1-NN; training-only scaling; no hyperparameter search",
+    "Development diagnostic, not independent final evaluation; repeated image-plan cases are not independent images",
+    "Mac extraction time is not phone time; no end-to-end savings or AUTO selection claimed"
+  ]
+}

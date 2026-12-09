@@ -1,0 +1,155 @@
+{
+  "status": "COMPLETE_PILOT",
+  "batch_id": "iphone16-independent-cal-pilot-20261208-05",
+  "phase": "pilot",
+  "sample_count": 10,
+  "measured_pilot_trials": 40,
+  "warmup_trials": 40,
+  "formal_trials": 0,
+  "pilot_successes": 40,
+  "pilot_errors": 0,
+  "warmup_successes": 40,
+  "hardware": [
+    "iPhone17,1"
+  ],
+  "metadata": {
+    "app_build": "7",
+    "app_version": "0.3.0",
+    "conditions": {
+      "application_state": 0,
+      "battery_level": 0.75,
+      "battery_state": 2,
+      "low_power_mode": false,
+      "thermal_state": 0
+    },
+    "environment": "ios-physical-device-27.2.1",
+    "server_model": {
+      "decoding": "greedy-no-cache-128-v1",
+      "ocr": "rapidocr-onnxruntime-1.4.4",
+      "ocr_manifest_sha256": "ed9e91e088a9cc5a2a9e1408bd41614ff28afc685212fda2a1cfb5793d74639b",
+      "preprocess": "exif-rgb-max1600-png-v1",
+      "translation": "Xenova/opus-mt-en-zh@046f55a",
+      "translation_execution": "cpu-unfused-deterministic-v1",
+      "translation_manifest_sha256": "63909f657650eb48451b76daf24b3f9ff9209b2f6f4fe45fbf9af3212c5fd9e1"
+    },
+    "started_at": "2026-12-08T13:15:22Z",
+    "timing": "Production PipelineRunner; excludes model preparation, health, file reads, logging, UI and inter-run pause"
+  },
+  "finished_at_utc": "2026-12-08T13:38:33Z",
+  "pause_seconds": 15,
+  "all_80_records_normal_foreground_non_low_power": true,
+  "cooldown_seconds": 0,
+  "output_consistency": {
+    "ind26-n02": {
+      "observed_modes": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "distinct_ocr_outputs": 2,
+      "distinct_translation_outputs": 2
+    },
+    "ind26-n03": {
+      "observed_modes": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "distinct_ocr_outputs": 1,
+      "distinct_translation_outputs": 1
+    },
+    "ind26-n06": {
+      "observed_modes": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "distinct_ocr_outputs": 1,
+      "distinct_translation_outputs": 1
+    },
+    "ind26-n17": {
+      "observed_modes": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "distinct_ocr_outputs": 1,
+      "distinct_translation_outputs": 1
+    },
+    "ind26-n18": {
+      "observed_modes": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "distinct_ocr_outputs": 2,
+      "distinct_translation_outputs": 2
+    },
+    "ind26-n20": {
+      "observed_modes": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "distinct_ocr_outputs": 3,
+      "distinct_translation_outputs": 3
+    },
+    "ind26-n21": {
+      "observed_modes": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "distinct_ocr_outputs": 2,
+      "distinct_translation_outputs": 2
+    },
+    "ind26-n25": {
+      "observed_modes": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "distinct_ocr_outputs": 2,
+      "distinct_translation_outputs": 2
+    },
+    "ind26-n29": {
+      "observed_modes": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "distinct_ocr_outputs": 3,
+      "distinct_translation_outputs": 3
+    },
+    "ind26-n34": {
+      "observed_modes": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "distinct_ocr_outputs": 2,
+      "distinct_translation_outputs": 2
+    }
+  },
+  "warmup_vs_pilot_output_changes": [],
+  "complete_batch_audit_passed": true,
+  "packet_and_sealed_calibration_hashes_match": true,
+  "evidence_sha256": {
+    "config.json": "f99d00b54c972fa9cadae6e70019ce4edcac1de6a111f22786b268e1d28d954c",
+    "ios-runs.jsonl": "b9a603ea9f84f494c6b2e32c4d883517af4e6d478dd6fc1177077edcd0b1add8",
+    "metadata.json": "04e9fa6751ba74bbfe1a13c63ca918062cf369c70745d369e282c649c22be7c9",
+    "progress.json": "7067bc7ead12c7731963a0156ac8f5a846eaa0e49bc09eb9caac62e450ef4756",
+    "trials.jsonl": "6a4dddcbfb31324b284d6f19a93f86ee65273cbee47fbc523bf96cd47442e462"
+  },
+  "interpretation": "One pilot repetition per image/partition, not 10-repeat formal calibration or AUTO evaluation. SUCCESS is pipeline completion, not semantic accuracy. Seven images have cross-partition output differences. Do not infer causal thermal improvement solely from changing pause: date and operating conditions also changed. Hotspot plus USB; actual physical transport not independently identified."
+}

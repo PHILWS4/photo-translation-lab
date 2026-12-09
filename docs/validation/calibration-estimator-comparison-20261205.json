@@ -1,0 +1,71 @@
+{
+  "kind": "paired_leave_image_out_development_comparison",
+  "methods": [
+    "constant-v1",
+    "nearest-log-bytes-v1"
+  ],
+  "batches": [
+    {
+      "batch": "iphone16",
+      "image_plan_cells": 16,
+      "errors": {
+        "constant-v1": {
+          "median_compute_relative_error": 0.32061500681704413,
+          "max_compute_relative_error": 0.8482331232817526,
+          "mean_compute_absolute_error_ms": 1188.7720091352169,
+          "outside_byte_range_cells": 8
+        },
+        "nearest-log-bytes-v1": {
+          "median_compute_relative_error": 2.6033378915602996,
+          "max_compute_relative_error": 8.178206004861245,
+          "mean_compute_absolute_error_ms": 3265.829610659754,
+          "outside_byte_range_cells": 8
+        }
+      },
+      "nearest_lower_absolute_error_cells": 5
+    },
+    {
+      "batch": "iphone15-baseline",
+      "image_plan_cells": 16,
+      "errors": {
+        "constant-v1": {
+          "median_compute_relative_error": 0.3222109927197472,
+          "max_compute_relative_error": 0.8593658965880541,
+          "mean_compute_absolute_error_ms": 1223.140589847105,
+          "outside_byte_range_cells": 8
+        },
+        "nearest-log-bytes-v1": {
+          "median_compute_relative_error": 2.604339233777838,
+          "max_compute_relative_error": 8.78598861046107,
+          "mean_compute_absolute_error_ms": 3353.9575611992127,
+          "outside_byte_range_cells": 8
+        }
+      },
+      "nearest_lower_absolute_error_cells": 7
+    },
+    {
+      "batch": "iphone15-expanded",
+      "image_plan_cells": 32,
+      "errors": {
+        "constant-v1": {
+          "median_compute_relative_error": 0.165299042087862,
+          "max_compute_relative_error": 0.5984230721290894,
+          "mean_compute_absolute_error_ms": 202.6923157530623,
+          "outside_byte_range_cells": 8
+        },
+        "nearest-log-bytes-v1": {
+          "median_compute_relative_error": 0.4538825527576775,
+          "max_compute_relative_error": 2.0040494461220106,
+          "mean_compute_absolute_error_ms": 386.02972525434825,
+          "outside_byte_range_cells": 8
+        }
+      },
+      "nearest_lower_absolute_error_cells": 12
+    }
+  ],
+  "limitations": [
+    "Development images already used in diagnosis, not an independent final test",
+    "Input file size does not measure text amount; no online AUTO or end-to-end savings demonstrated",
+    "Each image-plan cell is a paired comparison, not an independent replicate; no significance claim"
+  ]
+}

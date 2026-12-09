@@ -1,0 +1,148 @@
+{
+  "status": "AUDITED_EXISTING_PILOT_ONLY",
+  "batch_id": "iphone16-independent-cal-pilot-20261208-05",
+  "audit_date": "2026-12-09",
+  "source_trials_sha256": "6a4dddcbfb31324b284d6f19a93f86ee65273cbee47fbc523bf96cd47442e462",
+  "phase": "pilot",
+  "image_count": 10,
+  "pilot_records": 40,
+  "warmup_records": 40,
+  "pairwise_comparisons": [
+    {
+      "pair": [
+        "S0",
+        "S1"
+      ],
+      "equal_images": [
+        "ind26-n02",
+        "ind26-n03",
+        "ind26-n06",
+        "ind26-n17",
+        "ind26-n18",
+        "ind26-n21",
+        "ind26-n25",
+        "ind26-n34"
+      ],
+      "different_images": [
+        "ind26-n20",
+        "ind26-n29"
+      ],
+      "identical_source_different_translation": []
+    },
+    {
+      "pair": [
+        "S0",
+        "S2"
+      ],
+      "equal_images": [
+        "ind26-n02",
+        "ind26-n03",
+        "ind26-n06",
+        "ind26-n17",
+        "ind26-n18",
+        "ind26-n20",
+        "ind26-n21",
+        "ind26-n25",
+        "ind26-n29",
+        "ind26-n34"
+      ],
+      "different_images": [],
+      "identical_source_different_translation": []
+    },
+    {
+      "pair": [
+        "S0",
+        "S3"
+      ],
+      "equal_images": [
+        "ind26-n03",
+        "ind26-n06",
+        "ind26-n17"
+      ],
+      "different_images": [
+        "ind26-n02",
+        "ind26-n18",
+        "ind26-n20",
+        "ind26-n21",
+        "ind26-n25",
+        "ind26-n29",
+        "ind26-n34"
+      ],
+      "identical_source_different_translation": []
+    },
+    {
+      "pair": [
+        "S1",
+        "S2"
+      ],
+      "equal_images": [
+        "ind26-n02",
+        "ind26-n03",
+        "ind26-n06",
+        "ind26-n17",
+        "ind26-n18",
+        "ind26-n21",
+        "ind26-n25",
+        "ind26-n34"
+      ],
+      "different_images": [
+        "ind26-n20",
+        "ind26-n29"
+      ],
+      "identical_source_different_translation": []
+    },
+    {
+      "pair": [
+        "S1",
+        "S3"
+      ],
+      "equal_images": [
+        "ind26-n03",
+        "ind26-n06",
+        "ind26-n17"
+      ],
+      "different_images": [
+        "ind26-n02",
+        "ind26-n18",
+        "ind26-n20",
+        "ind26-n21",
+        "ind26-n25",
+        "ind26-n29",
+        "ind26-n34"
+      ],
+      "identical_source_different_translation": []
+    },
+    {
+      "pair": [
+        "S2",
+        "S3"
+      ],
+      "equal_images": [
+        "ind26-n03",
+        "ind26-n06",
+        "ind26-n17"
+      ],
+      "different_images": [
+        "ind26-n02",
+        "ind26-n18",
+        "ind26-n20",
+        "ind26-n21",
+        "ind26-n25",
+        "ind26-n29",
+        "ind26-n34"
+      ],
+      "identical_source_different_translation": []
+    }
+  ],
+  "identical_sentence_translation_conflicts": 0,
+  "distinct_observed_source_sentences": 130,
+  "within_mode_warmup_vs_pilot_changes": [],
+  "findings": [
+    "All 10 S0/S2 outputs match: no observed local/server translation divergence for these inputs.",
+    "S0/S1 differences on n20/n29 despite the same client P code path: differences cannot all be attributed to server P. Server/client image decoding, OCR implementation/runtime and organization remain candidates.",
+    "S1/S3 keep server O/C/T code but change P path: observed differences are consistent with P/decode effects, not proof of exact pixel cause.",
+    "Saved logs contain post-C segments, not normalized pixel buffers or raw OCR boxes; do not claim isolated root cause.",
+    "No same-source sentence with different translation observed across these 80 executions; this is finite-sample evidence only."
+  ],
+  "experiment_interpretation": "Future fixed-plan measurements describe the current four implementations, including their text/workload differences. They do not isolate computation placement at identical intermediate pixels/text. Preserve all 10 calibration inputs and errors; no cherry-picking. Evaluation remains sealed."
+}

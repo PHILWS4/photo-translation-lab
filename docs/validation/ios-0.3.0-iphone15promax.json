@@ -1,0 +1,400 @@
+{
+  "date": "2026-11-28",
+  "app_version": "0.3.0",
+  "app_build": "5",
+  "configuration": "Release",
+  "device": "iPhone 15 Pro Max",
+  "device_hardware": "iPhone16,2",
+  "environment": "ios-physical-device-26.6.2",
+  "scope": "synthetic functional validation; not a performance benchmark",
+  "passed": true,
+  "checks": [
+    {
+      "name": "tokenize-0",
+      "passed": true,
+      "detail": "exact"
+    },
+    {
+      "detail": "exact",
+      "passed": true,
+      "name": "tokenize-1"
+    },
+    {
+      "detail": "exact",
+      "passed": true,
+      "name": "tokenize-2"
+    },
+    {
+      "detail": "exact",
+      "passed": true,
+      "name": "tokenize-3"
+    },
+    {
+      "detail": "exact",
+      "passed": true,
+      "name": "tokenize-4"
+    },
+    {
+      "detail": "exact",
+      "passed": true,
+      "name": "tokenize-5"
+    },
+    {
+      "detail": "exact",
+      "passed": true,
+      "name": "tokenize-6"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-7",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-8",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-9",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-10",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-11",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-12",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-13",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-14",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-15",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-16",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-17",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-18",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-19",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-20",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-21",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-22",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-23",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-24",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-25",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-26",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-27",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-28",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-29",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-30",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-31",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "tokenize-32",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "decode-0",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "decode-1",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "decode-2",
+      "detail": "exact"
+    },
+    {
+      "passed": true,
+      "name": "translate-0",
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "passed": true,
+      "name": "translate-1",
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "passed": true,
+      "name": "translate-2",
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "passed": true,
+      "name": "translate-3",
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "passed": true,
+      "name": "translate-4",
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "passed": true,
+      "name": "translate-5",
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "passed": true,
+      "name": "translate-6",
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-7",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-8",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-9",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-10",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-11",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-12",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-13",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-14",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-15",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-16",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-17",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "translate-18",
+      "passed": true,
+      "detail": "input/output tokens and text exact"
+    },
+    {
+      "name": "input-limit",
+      "passed": true,
+      "detail": "本地翻译失败：单句超过 256 token；不会静默截断"
+    },
+    {
+      "name": "generation-limit",
+      "passed": true,
+      "detail": "本地翻译失败：译文生成达到长度上限；未把截断文本当成成功结果"
+    },
+    {
+      "name": "S0-hello",
+      "passed": true,
+      "detail": "all local; zero HTTP; reference text exact"
+    },
+    {
+      "name": "S0-menu",
+      "passed": true,
+      "detail": "all local; zero HTTP; reference text exact"
+    },
+    {
+      "name": "S0-blank",
+      "passed": true,
+      "detail": "all local; zero HTTP; reference text exact"
+    },
+    {
+      "name": "S0-rotated90",
+      "passed": true,
+      "detail": "all local; zero HTTP; reference text exact"
+    },
+    {
+      "name": "S0-upside_down",
+      "passed": true,
+      "detail": "all local; zero HTTP; reference text exact"
+    },
+    {
+      "name": "S0-skewed",
+      "passed": true,
+      "detail": "all local; zero HTTP; reference text exact"
+    },
+    {
+      "name": "S0-eight_lines",
+      "passed": true,
+      "detail": "all local; zero HTTP; reference text exact"
+    },
+    {
+      "name": "S0-wide_line",
+      "passed": true,
+      "detail": "all local; zero HTTP; reference text exact"
+    },
+    {
+      "name": "S1-hello",
+      "passed": true,
+      "detail": "reference text exact"
+    },
+    {
+      "name": "S2-hello",
+      "passed": true,
+      "detail": "reference text exact"
+    },
+    {
+      "name": "S3-hello",
+      "passed": true,
+      "detail": "reference text exact"
+    },
+    {
+      "name": "S1-menu",
+      "passed": true,
+      "detail": "reference text exact"
+    },
+    {
+      "name": "S2-menu",
+      "passed": true,
+      "detail": "reference text exact"
+    },
+    {
+      "name": "S3-menu",
+      "passed": true,
+      "detail": "reference text exact"
+    },
+    {
+      "name": "S1-blank",
+      "passed": true,
+      "detail": "reference text exact"
+    },
+    {
+      "name": "S2-blank",
+      "passed": true,
+      "detail": "reference text exact"
+    },
+    {
+      "name": "S3-blank",
+      "passed": true,
+      "detail": "reference text exact"
+    }
+  ],
+  "local_translation": {
+    "translation_execution": "cpu-unfused-deterministic-v1",
+    "decoding": "greedy-no-cache-128-v1",
+    "provider": "CPU",
+    "sentencepiece": "0.2.1",
+    "translation": "Xenova/opus-mt-en-zh@046f55a",
+    "inter_threads": "1",
+    "onnxruntime": "1.24.2",
+    "normalization": "sentencepiece-no-moses",
+    "translation_manifest_sha256": "63909f657650eb48451b76daf24b3f9ff9209b2f6f4fe45fbf9af3212c5fd9e1",
+    "intra_threads": "2",
+    "native_manifest_sha256": "460a590e667e2f9d58bd9803d104f46f85b3b9d3591308e0f27120a7206e05c5"
+  },
+  "physical_offline_check": {
+    "result": "not performed in this session",
+    "evidence": "S0 self-tests verify local stages and zero recorded HTTP fields; no new airplane-mode test was requested."
+  }
+}

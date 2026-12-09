@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "scope": "validated build 7 snapshot, AUTO excluded",
+  "python_tests": {
+    "passed": 69,
+    "warnings": 2
+  },
+  "ios_release_unsigned_build": "passed",
+  "fixed_models": "verified",
+  "bundled_hello_bytes": "verified",
+  "swift_image_feature_checks": "passed",
+  "swift_link_probe_checks": "passed",
+  "real_device_evidence": [
+    "ios-build6-link-probe-iphone16pro.json",
+    "ios-build7-image-features-iphone16pro.json",
+    "independent-cal-pilot-20261208-05.json"
+  ],
+  "auto_included": false,
+  "new_phone_tests_run_for_publication": false,
+  "limitations": [
+    "Diagnostic and prediction tools do not establish translation accuracy or dynamic speedup.",
+    "Existing device evidence retains its original dates and scope.",
+    "Windows backend remains unverified."
+  ]
+}

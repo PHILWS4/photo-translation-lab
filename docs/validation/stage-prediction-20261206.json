@@ -1,0 +1,108 @@
+{
+  "kind": "stage_prediction_development_comparison_not_auto",
+  "methods": [
+    "constant-v1",
+    "stage-log-ridge-v1"
+  ],
+  "batches": [
+    {
+      "batch": "iphone16",
+      "methods": {
+        "constant-v1": {
+          "compared_cells": 16,
+          "median_compute_relative_error": 0.32061500681704413,
+          "max_compute_relative_error": 0.8482331232817526,
+          "mean_compute_absolute_error_ms": 1188.7720091352169,
+          "stage_mae_ms": {
+            "P": 30.743201808838176,
+            "O": 271.89082551366624,
+            "C": 0.000699228537036106,
+            "T": 995.3064700533296
+          }
+        },
+        "stage-log-ridge-v1": {
+          "compared_cells": 16,
+          "median_compute_relative_error": 0.6570469894006156,
+          "max_compute_relative_error": 1.712125723583426,
+          "mean_compute_absolute_error_ms": 1509.9364036970649,
+          "stage_mae_ms": {
+            "P": 28.245976885508753,
+            "O": 359.90248808732696,
+            "C": 0.000699228537036106,
+            "T": 1135.181076811521
+          }
+        }
+      },
+      "source_trials_sha256": "dac9ea858032f6e53112f4f1f0a71906b006bfa5ad09c9035ed299dbf9d4c7e3",
+      "feature_file_sha256": "4546ec536a64abc3c3008708fe2d838889faf5a59da73dfc524a5dcc7a875192"
+    },
+    {
+      "batch": "iphone15-baseline",
+      "methods": {
+        "constant-v1": {
+          "compared_cells": 16,
+          "median_compute_relative_error": 0.3222109927197472,
+          "max_compute_relative_error": 0.8593658965880541,
+          "mean_compute_absolute_error_ms": 1223.140589847105,
+          "stage_mae_ms": {
+            "P": 29.58372134995321,
+            "O": 284.0636497427001,
+            "C": 0.0008528646915801801,
+            "T": 1017.3444791653151
+          }
+        },
+        "stage-log-ridge-v1": {
+          "compared_cells": 16,
+          "median_compute_relative_error": 0.652674456348636,
+          "max_compute_relative_error": 1.7646422204562833,
+          "mean_compute_absolute_error_ms": 1538.5608464336008,
+          "stage_mae_ms": {
+            "P": 26.73217438501079,
+            "O": 375.9438494879732,
+            "C": 0.0008528646915801801,
+            "T": 1149.6451849896075
+          }
+        }
+      },
+      "source_trials_sha256": "bfcff319df14ded1355aceef3626d005e509049a6bccb9880a1c62767a46b5f2",
+      "feature_file_sha256": "4546ec536a64abc3c3008708fe2d838889faf5a59da73dfc524a5dcc7a875192"
+    },
+    {
+      "batch": "iphone15-expanded",
+      "methods": {
+        "constant-v1": {
+          "compared_cells": 32,
+          "median_compute_relative_error": 0.165299042087862,
+          "max_compute_relative_error": 0.5984230721290894,
+          "mean_compute_absolute_error_ms": 202.6923157530623,
+          "stage_mae_ms": {
+            "P": 33.71903515772812,
+            "O": 70.32148046521421,
+            "C": 0.00017252841644221917,
+            "T": 160.254444006126
+          }
+        },
+        "stage-log-ridge-v1": {
+          "compared_cells": 32,
+          "median_compute_relative_error": 0.18098238733602234,
+          "max_compute_relative_error": 0.588337859387186,
+          "mean_compute_absolute_error_ms": 204.02568966621675,
+          "stage_mae_ms": {
+            "P": 30.431663822616528,
+            "O": 63.00720503429441,
+            "C": 0.00017252841644221917,
+            "T": 189.7284989953044
+          }
+        }
+      },
+      "source_trials_sha256": "173bd75999c88cffd66c98b38ac0488e66ab42e6ba2d81872cdebca6fb1e9f05",
+      "feature_file_sha256": "4546ec536a64abc3c3008708fe2d838889faf5a59da73dfc524a5dcc7a875192"
+    }
+  ],
+  "limitations": [
+    "Fixed ridge=10; no hyperparameter search; preprocessing/scaling/range fitted on training images only",
+    "Development images already inspected; not independent final evaluation",
+    "Mac-extracted image features are pre-OCR; no recognized text or actual output token count used",
+    "Payload model held constant; no end-to-end latency savings, failure-rate or AUTO claim"
+  ]
+}

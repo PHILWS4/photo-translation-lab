@@ -126,7 +126,7 @@ enum BenchmarkRunner {
                             "cooldown_seconds": cooldown]
                         do {
                             let result = try await runner.run(data: data, mode: mode, address: config.server,
-                                                            environment: environment, deviceLabel: "midterm-iphone16pro")
+                                                            environment: environment, deviceLabel: "benchmark-device")
                             row["measurement"] = try JSONSerialization.jsonObject(with: JSONEncoder().encode(result.measurement))
                             row["segments"] = result.segments.map(\.text)
                             row["translations"] = result.translations.map(\.text)

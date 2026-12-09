@@ -1,0 +1,62 @@
+{
+  "status": "VERIFIED",
+  "environment": "ios-physical-device-27.2.1",
+  "device_hardware": "iPhone17,1",
+  "app_build": "7",
+  "feature_version": "imageio-srgb-thumb128-features-v1",
+  "recorded_at_utc": "2026-12-05T15:36:41Z",
+  "images": 8,
+  "first_per_image_records": 8,
+  "repeat_records": 40,
+  "maximum_feature_delta_from_mac": 0.0,
+  "repeat_ms": {
+    "min": 0.33579161390662193,
+    "median": 2.3840416688472033,
+    "max": 4.600416752509773
+  },
+  "per_image": [
+    {
+      "sample": "blank",
+      "first_ms": 1.1419166112318635,
+      "repeat_median_ms": 1.049666665494442
+    },
+    {
+      "sample": "eight_lines",
+      "first_ms": 2.704625017940998,
+      "repeat_median_ms": 2.669750014320016
+    },
+    {
+      "sample": "hello",
+      "first_ms": 18.329291604459286,
+      "repeat_median_ms": 4.034208366647363
+    },
+    {
+      "sample": "menu",
+      "first_ms": 3.3833333291113377,
+      "repeat_median_ms": 3.0942916637286544
+    },
+    {
+      "sample": "rotated90",
+      "first_ms": 2.955624950118363,
+      "repeat_median_ms": 2.226041629910469
+    },
+    {
+      "sample": "skewed",
+      "first_ms": 2.5006666546687484,
+      "repeat_median_ms": 2.407583291642368
+    },
+    {
+      "sample": "upside_down",
+      "first_ms": 1.646124990656972,
+      "repeat_median_ms": 1.5475000254809856
+    },
+    {
+      "sample": "wide_line",
+      "first_ms": 0.3548749955371022,
+      "repeat_median_ms": 0.3680833615362644
+    }
+  ],
+  "scope": "Eight bundled synthetic fixtures only; no real-photo accuracy or AUTO benefit claim. Only the first overall sample includes process-first extraction. File read, UI and serialization excluded from extraction_ms; hash included.",
+  "report_sha256": "eb8020d3cba29a5f7b3084d0d8336cff69c5fe531a1b8b93a986213e1a8a1475",
+  "reference_sha256": "4e265bbcfea5938a9e358685c3f0a52e189398435e2c2527d180fb2cb7a09c72"
+}

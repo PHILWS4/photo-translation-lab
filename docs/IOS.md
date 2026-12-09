@@ -1,6 +1,27 @@
 # iPhone 接入与当前完成范围
 
-更新时间：2026-11-24，iOS 应用版本 0.3.0。实验设备为 iPhone 15 Pro Max 和 iPhone 16 Pro。不要把两台手机的测量混成一组；系统版本以每次日志为准。
+更新时间：2026-12-09，iOS 应用版本 0.3.0，build 6 新增链路诊断，build 7 新增独立图像特征自检。实验设备为 iPhone 15 Pro Max 和 iPhone 16 Pro。不要把两台手机的测量混成一组；系统版本以每次日志为准。
+
+本次发布版本为 build 7。AUTO build 8 尚未完成真机功能验收，其源码与配置暂留本地，不随本次上传。
+
+## 图像特征诊断（build 7）
+
+16 Pro 已安装并通过 8 个内置样例共 48 条特征测量，iOS 27.2.1；15 Pro Max 未更新 build 7。该版本只新增开发启动参数 `--feature-self-test`，未在普通四方案运行时自动提取特征，也不是 AUTO。
+
+ImageFeatures.swift 在 OCR 前可读取输入尺寸、方向和文件大小，生成最长边 128 像素、方向校正的 sRGB 缩略图，透明部分合成到白底；按固定整数亮度公式计算明暗均值/标准差、暗像素比例、16 档熵及水平/垂直邻接差。这些是图像统计特征，不等于文字数或识别准确率。固定公式见源码，版本 imageio-srgb-thumb128-features-v1。
+
+自检使用打包的原始 Fixtures 字节并核对哈希，每图第 0 次标为 first_per_image，后续 5 次标为 repeat。只有全局第一张图片含进程首次提取的开销，不能称每张首次都是冷启动。extraction_ms 包含输入校验、缩略图解码/绘制、统计和 SHA256，排除输入文件读取、线程调度等待、UI 和日志编码；文件读取另记，diagnostic_total_ms 包括启动等待等，不能直接当特征提取耗时。
+
+输出在 Documents/feature-checks/features-UUID.json，状态异常时保留部分证据并标 ERROR。App 原有“导出测量日志”可分享当前自检文件；这不包含识别原文、译文或照片。现有八图与 Mac 参考的特征值一致，40 条重复提取中位数 2.384 ms、范围 0.336–4.600 ms，进程首张 Hello 为 18.329 ms。仅合成小样例；不能外推到 2000 万像素照片或宣称 AUTO 收益。摘要见 docs/validation/ios-build7-image-features-iphone16pro.json。
+
+Mac 复验（输出文件须不存在）：
+
+```bash
+mkdir -p results/feature-check
+xcrun swiftc -module-cache-path results/feature-check/cache -parse-as-library ios/PhotoTranslationLab/ImageFeatures.swift ios/ImageFeatureChecks.swift -o results/feature-check/checks
+results/feature-check/checks ios/Fixtures results/feature-check/mac-reference.json
+.venv/bin/python scripts/analyze_image_features.py /手机导出的文件.json results/feature-check/mac-reference.json --output results/feature-check/verified.json
+```
 
 本次设备工具读取：15 Pro Max 为 iOS 26.6.2（iPhone16,2），16 Pro 为 iOS 27.2（iPhone17,1）。两台系统版本不同，应先分别在每台手机内部比较划分方案；跨设备差异不能全部归因于硬件型号。
 
@@ -13,7 +34,18 @@
 | S2：客户端 P/O/C，服务端 T | 已实现并通过真实推理验收 | 0.2.0 已实现；本地三个 OCR 模型，只上传 JSON 文本 |
 | S3：服务端 P/O/C/T | 已实现并通过真实推理验收 | 已接入；上传当前实验输入的原始字节 |
 
-当前 iOS 工程已实现四种固定方案；动态调度及正式统计实验尚未完成。`LocalInference` 的 OCR 和翻译均已通过 C++/ONNX Runtime 实现。S2 错误不会静默退回服务器识别。没有切换到 Apple Vision 或 Apple Translation。
+当前 iOS 工程已实现四种固定方案，固定方案已完成三批共 720 次正式测量（详见 HANDOFF）；动态调度及其评测尚未完成。`LocalInference` 的 OCR 和翻译均已通过 C++/ONNX Runtime 实现。S2 错误不会静默退回服务器识别。没有切换到 Apple Vision 或 Apple Translation。
+
+## 独立链路诊断（build 6）
+
+1. Mac 双击 `启动链路探测服务.command`，记录终端中当前电脑地址（端口 8877）。它与翻译服务 8765 独立，不加载模型。
+2. 手机与 Mac 在允许设备互访的同一局域网；打开 App 下方“4 · 链路测量”，填写上述地址。也可从已经填好的翻译服务器地址生成探测地址，但更换网络后必须更新电脑 IP。
+3. 关闭低电量模式，手机降温后点击“测量上下行与请求耗时（5 轮）”，保持前台。测量约传输 13 MiB 随机字节，不传图片或识别文本；期间不能同时运行四方案。
+4. 查看 HTTP 往返中位数、应用层上下行估计和日志。波动大、负斜率或负截距时显示“无法可靠估计”，不能改填零或任意带宽。
+5. “导出本次链路日志”分享独立 JSON。文件在 Documents/link-probes/probe-UUID.json，失败/取消也保存已验证样本，不覆盖旧记录、不混入 ios-runs.jsonl。日志包含局域网地址、设备和系统信息，公开前审阅。
+6. 手机离开前台会取消本次测量；通信或校验失败不产生速率估计。完成后 Mac 探测服务按 Control+C 关闭。
+
+开发复验可用启动参数 `--probe-address http://电脑IP:8877` 自动运行一次；不应同时传其他自检/批量参数。测量协议、计时边界与解释限制见 [SCHEDULING.md](SCHEDULING.md)。build 6 未改变 P/O/C/T、模型或四方案计时；15 Pro Max 是否安装此版须单独核实。
 
 ## 新手操作：第一次安装
 

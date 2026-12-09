@@ -1,0 +1,10 @@
+{
+  "A": {
+    "generation_limit": 40
+  },
+  "B": {
+    "generation_limit": 39,
+    "connection_lost": 1
+  },
+  "C": {}
+}

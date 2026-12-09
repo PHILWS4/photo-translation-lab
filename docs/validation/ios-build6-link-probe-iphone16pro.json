@@ -1,0 +1,78 @@
+{
+  "status": "COMPLETE",
+  "device_hardware": "iPhone17,1",
+  "environment": "ios-physical-device-27.2.1",
+  "app_version": "0.3.0",
+  "app_build": "6",
+  "recorded_at_utc": "2026-12-05T08:40:48Z",
+  "rounds": 5,
+  "probe_total_ms": 802.7494999114424,
+  "http_ping_median_ms": 15.338916680775583,
+  "directions": {
+    "download": {
+      "application_effective_Bps": 66034898.05113509,
+      "fit_r2": 0.9299557190403732,
+      "intercept_ms": 10.855406484350956,
+      "median_by_size": [
+        {
+          "body_bytes": 1024,
+          "elapsed_ms": 12.757958378642797
+        },
+        {
+          "body_bytes": 262144,
+          "elapsed_ms": 12.311583384871483
+        },
+        {
+          "body_bytes": 1048576,
+          "elapsed_ms": 27.361083310097456
+        }
+      ],
+      "reason": null,
+      "slope_ms_per_byte": 1.514350789525919e-05,
+      "status": "ESTIMATED"
+    },
+    "upload": {
+      "application_effective_Bps": 90348974.4177023,
+      "fit_r2": 0.9863038102584426,
+      "intercept_ms": 14.362245886472113,
+      "median_by_size": [
+        {
+          "body_bytes": 1024,
+          "elapsed_ms": 13.781375018879771
+        },
+        {
+          "body_bytes": 262144,
+          "elapsed_ms": 18.05254176724702
+        },
+        {
+          "body_bytes": 1048576,
+          "elapsed_ms": 25.771458283998072
+        }
+      ],
+      "reason": null,
+      "slope_ms_per_byte": 1.1068194259480907e-05,
+      "status": "ESTIMATED"
+    }
+  },
+  "conditions_before": {
+    "application_state": 0,
+    "battery_level": 0.949999988079071,
+    "battery_state": 2,
+    "low_power_mode": false,
+    "thermal_state": 0
+  },
+  "conditions_after": {
+    "application_state": 0,
+    "battery_level": 0.949999988079071,
+    "battery_state": 2,
+    "low_power_mode": false,
+    "thermal_state": 0
+  },
+  "validated_transfers": 30,
+  "warmup_records": 3,
+  "raw_sha256": "66ab76e9a9c5eab439851715121a23b8eb47bdb588d931258e1d653dcc489997",
+  "raw_file": "probe-771DE00F-DB63-454E-8605-2A4D171548FC.json",
+  "network_context": "User-connected iPhone personal hotspot; USB debugging cable attached; physical transport not independently identified",
+  "scope": "Single-run functional acceptance; HTTP application estimates, not physical bandwidth or pure RTT; not AUTO evaluation",
+  "verification": "Unique 5x3x2 trial coverage; Swift fits recomputed with Python; foreground, nominal temperature, no low power before/after"
+}

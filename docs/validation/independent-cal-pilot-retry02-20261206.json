@@ -1,0 +1,23 @@
+{
+  "status": "ABORTED_DURING_SERVER_HEALTH_CHECK",
+  "batch_id": "iphone16-independent-cal-pilot-20261206-02",
+  "role": "calibration",
+  "planned_pilot_trials": 40,
+  "planned_warmup_trials": 40,
+  "recorded_pilot_trials": 0,
+  "recorded_warmup_trials": 0,
+  "error": "The request timed out.",
+  "metadata_created": false,
+  "evidence_sha256": {
+    "config.json": "9347e38b1e3ff8eff1eb98bbec052a08b8fa8cd68fa32a816d29ed4485d40b4f",
+    "progress.json": "0f0adee8739098b602f2194fea9f585de791610223ded8ffc6b29c55cd402002"
+  },
+  "diagnostic_facts": [
+    "App launch succeeded after user unlocked phone",
+    "Mac LAN health request returned ready with expected fixed model identifiers",
+    "Server listens on all IPv4 interfaces at port 8765",
+    "Mac application firewall disabled",
+    "Device debug transport wired; Wi-Fi connectivity cannot be inferred from USB pairing"
+  ],
+  "interpretation": "No measured OCR/translation trials. Local health success does not prove phone-to-Mac reachability. Exact network blocking cause unresolved; awaiting personal-hotspot switch."
+}

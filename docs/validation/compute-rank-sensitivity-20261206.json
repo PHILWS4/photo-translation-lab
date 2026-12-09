@@ -1,0 +1,71 @@
+[
+  {
+    "batch": "iphone16",
+    "kind": "offline_compute_only_rank_sensitivity_not_auto",
+    "source_trials_sha256": "dac9ea858032f6e53112f4f1f0a71906b006bfa5ad09c9035ed299dbf9d4c7e3",
+    "compared_images": 4,
+    "methods": {
+      "constant-v1": {
+        "oracle_agreement_count": 2,
+        "median_compute_regret_ms": 10.880270831112739,
+        "max_compute_regret_ms": 38.78950001426597
+      },
+      "stage-log-ridge-v1": {
+        "oracle_agreement_count": 3,
+        "median_compute_regret_ms": 0.0,
+        "max_compute_regret_ms": 21.760541662225478
+      }
+    },
+    "limitations": [
+      "Omits all network/queue/codec/health/decision costs; cannot choose actual end-to-end fastest plan",
+      "Successful, normal-condition, all-four-plan comparison only; failed images excluded explicitly",
+      "Oracle uses held-out outcomes for retrospective scoring only, never for prediction"
+    ]
+  },
+  {
+    "batch": "iphone15-baseline",
+    "kind": "offline_compute_only_rank_sensitivity_not_auto",
+    "source_trials_sha256": "bfcff319df14ded1355aceef3626d005e509049a6bccb9880a1c62767a46b5f2",
+    "compared_images": 4,
+    "methods": {
+      "constant-v1": {
+        "oracle_agreement_count": 3,
+        "median_compute_regret_ms": 0.0,
+        "max_compute_regret_ms": 6.985937489530897
+      },
+      "stage-log-ridge-v1": {
+        "oracle_agreement_count": 3,
+        "median_compute_regret_ms": 0.0,
+        "max_compute_regret_ms": 6.985937489530897
+      }
+    },
+    "limitations": [
+      "Omits all network/queue/codec/health/decision costs; cannot choose actual end-to-end fastest plan",
+      "Successful, normal-condition, all-four-plan comparison only; failed images excluded explicitly",
+      "Oracle uses held-out outcomes for retrospective scoring only, never for prediction"
+    ]
+  },
+  {
+    "batch": "iphone15-expanded",
+    "kind": "offline_compute_only_rank_sensitivity_not_auto",
+    "source_trials_sha256": "173bd75999c88cffd66c98b38ac0488e66ab42e6ba2d81872cdebca6fb1e9f05",
+    "compared_images": 8,
+    "methods": {
+      "constant-v1": {
+        "oracle_agreement_count": 6,
+        "median_compute_regret_ms": 0.0,
+        "max_compute_regret_ms": 61.55574999138253
+      },
+      "stage-log-ridge-v1": {
+        "oracle_agreement_count": 6,
+        "median_compute_regret_ms": 0.0,
+        "max_compute_regret_ms": 61.55574999138253
+      }
+    },
+    "limitations": [
+      "Omits all network/queue/codec/health/decision costs; cannot choose actual end-to-end fastest plan",
+      "Successful, normal-condition, all-four-plan comparison only; failed images excluded explicitly",
+      "Oracle uses held-out outcomes for retrospective scoring only, never for prediction"
+    ]
+  }
+]

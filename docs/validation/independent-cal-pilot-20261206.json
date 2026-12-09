@@ -1,0 +1,40 @@
+{
+  "status": "ABORTED_BEFORE_SAMPLING",
+  "batch_id": "iphone16-independent-cal-pilot-20261206-01",
+  "dataset_sha256": "56b529431b7b8a20dfe3b950ce7f5e53acbe0b1aecf2780659be647207b45220",
+  "role": "calibration",
+  "sample_count": 10,
+  "planned_pilot_trials": 40,
+  "planned_warmup_trials": 40,
+  "recorded_pilot_trials": 0,
+  "recorded_warmup_trials": 0,
+  "reason": "手机持续非正常温度状态，停止本批次并保留已有记录",
+  "startup_conditions": {
+    "application_state": 1,
+    "battery_level": 0.5,
+    "battery_state": 2,
+    "low_power_mode": false,
+    "thermal_state": 1
+  },
+  "app_version": "0.3.0",
+  "app_build": "7",
+  "environment": "ios-physical-device-27.2.1",
+  "started_at_utc": "2026-12-06T08:05:49Z",
+  "server_model": {
+    "decoding": "greedy-no-cache-128-v1",
+    "ocr": "rapidocr-onnxruntime-1.4.4",
+    "ocr_manifest_sha256": "ed9e91e088a9cc5a2a9e1408bd41614ff28afc685212fda2a1cfb5793d74639b",
+    "preprocess": "exif-rgb-max1600-png-v1",
+    "translation": "Xenova/opus-mt-en-zh@046f55a",
+    "translation_execution": "cpu-unfused-deterministic-v1",
+    "translation_manifest_sha256": "63909f657650eb48451b76daf24b3f9ff9209b2f6f4fe45fbf9af3212c5fd9e1"
+  },
+  "evidence_sha256": {
+    "config.json": "63b1eaa2b8f655b68a419ab9e44c8dfad989163a5777c6611abf3738f6897f1f",
+    "metadata.json": "4ca0da9bc5ef3f58863127b04fb4ff04dad540513264c04eb77003f813469140",
+    "progress.json": "cdcb742d4bdee7a93b1dd8bdec80f5a04244407b7f5c9574695197138f21bcb8"
+  },
+  "input_packet_matches_device_config": true,
+  "evaluation_inputs_transferred": false,
+  "interpretation": "Waited up to 300 seconds for nominal thermal state; no trial or pipeline measurement logs were created. Not a performance result. User requested to save work and defer retest."
+}

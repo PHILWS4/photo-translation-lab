@@ -1,0 +1,89 @@
+{
+  "status": "ABORTED_DURING_WARMUP",
+  "batch_id": "iphone16-independent-cal-pilot-20261206-03",
+  "dataset_sha256": "56b529431b7b8a20dfe3b950ce7f5e53acbe0b1aecf2780659be647207b45220",
+  "role": "calibration",
+  "planned_pilot_trials": 40,
+  "planned_warmup_trials": 40,
+  "recorded_pilot_trials": 0,
+  "recorded_warmup_trials": 20,
+  "warmup_outcomes": {
+    "SUCCESS": 20
+  },
+  "sample_mode_counts": {
+    "ind26-n03": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 1,
+      "S0": 1
+    },
+    "ind26-n06": {
+      "S2": 1,
+      "S0": 1,
+      "S1": 1,
+      "S3": 1
+    },
+    "ind26-n17": {
+      "S3": 1,
+      "S1": 1,
+      "S2": 1,
+      "S0": 1
+    },
+    "ind26-n18": {
+      "S1": 1,
+      "S3": 1,
+      "S2": 1,
+      "S0": 1
+    },
+    "ind26-n21": {
+      "S0": 1,
+      "S3": 1,
+      "S1": 1,
+      "S2": 1
+    }
+  },
+  "thermal_transitions": {
+    "0->0": 19,
+    "0->1": 1
+  },
+  "nonforeground_warmups": 0,
+  "low_power_warmups": 0,
+  "reason": "手机持续非正常温度状态，停止本批次并保留已有记录",
+  "metadata": {
+    "app_build": "7",
+    "app_version": "0.3.0",
+    "conditions": {
+      "application_state": 0,
+      "battery_level": 0.550000011920929,
+      "battery_state": 2,
+      "low_power_mode": false,
+      "thermal_state": 0
+    },
+    "environment": "ios-physical-device-27.2.1",
+    "server_model": {
+      "decoding": "greedy-no-cache-128-v1",
+      "ocr": "rapidocr-onnxruntime-1.4.4",
+      "ocr_manifest_sha256": "ed9e91e088a9cc5a2a9e1408bd41614ff28afc685212fda2a1cfb5793d74639b",
+      "preprocess": "exif-rgb-max1600-png-v1",
+      "translation": "Xenova/opus-mt-en-zh@046f55a",
+      "translation_execution": "cpu-unfused-deterministic-v1",
+      "translation_manifest_sha256": "63909f657650eb48451b76daf24b3f9ff9209b2f6f4fe45fbf9af3212c5fd9e1"
+    },
+    "started_at": "2026-12-06T11:45:59Z",
+    "timing": "Production PipelineRunner; excludes model preparation, health, file reads, logging, UI and inter-run pause"
+  },
+  "hardware": [
+    "iPhone17,1"
+  ],
+  "partial_integrity_checks_passed": true,
+  "complete_batch_analyzer_rejected": true,
+  "evidence_sha256": {
+    "config.json": "77884ae63e7215158250ed4847b6c4e3228f27cf831d4a368f16873ee708d116",
+    "ios-runs.jsonl": "fea42867c9fdca73f8b70cab787edd75d18bdb6323365c44e6eee2c45d5a5d5f",
+    "metadata.json": "78d502f5000b0eb28ec86f72a5961f03a054ad26f408321b9e205e5af2aa8797",
+    "progress.json": "cdcb742d4bdee7a93b1dd8bdec80f5a04244407b7f5c9574695197138f21bcb8",
+    "trials.jsonl": "bab66cc549c383fa7aeea84b04d543259defce05283869c683bb652e67993f42"
+  },
+  "network_note": "User connected Mac to 16 Pro personal hotspot; USB remained attached. Physical data path not independently identified.",
+  "interpretation": "Partial warmup diagnostics only, not a completed pilot or formal performance dataset. All observed returns SUCCESS, not semantic accuracy. Final uncompleted cooldown is not present in per-trial cooldown counters."
+}

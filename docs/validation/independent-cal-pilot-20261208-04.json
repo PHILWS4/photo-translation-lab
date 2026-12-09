@@ -1,0 +1,17 @@
+{
+  "status": "ABORTED_DURING_SERVER_HEALTH_CHECK",
+  "batch_id": "iphone16-independent-cal-pilot-20261208-04",
+  "pause_seconds": 15,
+  "role": "calibration",
+  "planned_warmup_trials": 40,
+  "planned_pilot_trials": 40,
+  "recorded_warmup_trials": 0,
+  "recorded_pilot_trials": 0,
+  "error": "The Internet connection appears to be offline.",
+  "input_packet_matches_device_config": true,
+  "evidence_sha256": {
+    "config.json": "9228dcb49e457af91c280f5565aa1210424310ded28c252aa704a236beea2b28",
+    "progress.json": "903783011759529109ce9ea0b3ef25712eb98842784a76a0f941407302984696"
+  },
+  "interpretation": "No inference or temperature evidence collected in this attempt. iOS reports offline; network/permission cause is not yet established. Do not pool with previous incomplete attempts."
+}

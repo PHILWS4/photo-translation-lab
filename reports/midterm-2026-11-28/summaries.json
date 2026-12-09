@@ -1,0 +1,2043 @@
+{
+  "A": {
+    "batch_id": "formal-20261127-02",
+    "phase": "formal",
+    "formal_attempts": 200,
+    "warmup_attempts": 20,
+    "successes": 160,
+    "errors": 40,
+    "groups": [
+      {
+        "sample_id": "01",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1010.0667249993421,
+        "median_ms": 1003.910958301276,
+        "sd_ms": 22.60408809468165,
+        "min_ms": 990.5577499885112,
+        "max_ms": 1064.1419583698735,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 101.70907917199656,
+          "O": 414.99215833609924,
+          "C": 0.0038666592445224524,
+          "T": 493.3593833411578
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "01",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1052.0398333261255,
+        "median_ms": 1059.590645803837,
+        "sd_ms": 71.60807709042922,
+        "min_ms": 939.7057500318624,
+        "max_ms": 1145.2898333664052,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2173522,
+        "mean_stage_ms": {
+          "P": 104.21953333425336,
+          "O": 323.3611,
+          "C": 0.002,
+          "T": 396.41880000000003
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "01",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1007.709424989298,
+        "median_ms": 1010.2358124859165,
+        "sd_ms": 32.76518622709547,
+        "min_ms": 940.6564166420139,
+        "max_ms": 1043.2013749377802,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 293,
+        "mean_stage_ms": {
+          "P": 106.56002917676233,
+          "O": 411.39576250570826,
+          "C": 0.0038916768971830606,
+          "T": 423.8749
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "01",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 855.7893333490938,
+        "median_ms": 856.9121250184253,
+        "sd_ms": 32.31476014513841,
+        "min_ms": 815.0759166455828,
+        "max_ms": 894.0318333916366,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 224355,
+        "mean_stage_ms": {
+          "P": 101.2285,
+          "O": 288.2557,
+          "C": 0.002,
+          "T": 396.7225
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "02",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1017.2926541650668,
+        "median_ms": 1020.3546249831561,
+        "sd_ms": 34.88361946479972,
+        "min_ms": 959.9271250190213,
+        "max_ms": 1090.2421250357293,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 163.4513208293356,
+          "O": 486.6150250134524,
+          "C": 0.003487500362098217,
+          "T": 367.22033750265837
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "02",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1179.6589041652624,
+        "median_ms": 1171.958791645011,
+        "sd_ms": 67.69840936151162,
+        "min_ms": 1089.2910833354108,
+        "max_ms": 1283.8952083257027,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 4478115,
+        "mean_stage_ms": {
+          "P": 165.38668750436045,
+          "O": 360.9574,
+          "C": 0.002,
+          "T": 284.6087
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "02",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1028.0658791656606,
+        "median_ms": 1010.7669375138357,
+        "sd_ms": 67.7813768488665,
+        "min_ms": 976.3485833536834,
+        "max_ms": 1214.9615000234917,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 248,
+        "mean_stage_ms": {
+          "P": 167.6951333298348,
+          "O": 486.5493541583419,
+          "C": 0.0036458310205489397,
+          "T": 308.6113
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "02",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 907.9907333129086,
+        "median_ms": 883.0335832899436,
+        "sd_ms": 74.95814400945957,
+        "min_ms": 798.1827083858661,
+        "max_ms": 1024.017041665502,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 1251154,
+        "mean_stage_ms": {
+          "P": 126.3774,
+          "O": 341.9937,
+          "C": 0.002,
+          "T": 280.2672
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "03",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 665.3755291772541,
+        "median_ms": 666.4284375146963,
+        "sd_ms": 8.619550097294923,
+        "min_ms": 652.085708337836,
+        "max_ms": 679.0801666793413,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 147.72048749146052,
+          "O": 360.66057916614227,
+          "C": 0.003137486055493355,
+          "T": 156.9888208352495
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "03",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 814.7284458333161,
+        "median_ms": 790.6731875264086,
+        "sd_ms": 92.46020447387536,
+        "min_ms": 688.7114999699406,
+        "max_ms": 974.9921249458566,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2690868,
+        "mean_stage_ms": {
+          "P": 142.18833333579823,
+          "O": 287.3683,
+          "C": 0.0019,
+          "T": 123.2041
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "03",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 700.1889583247248,
+        "median_ms": 684.9443124374375,
+        "sd_ms": 52.89139949005966,
+        "min_ms": 651.9051250070333,
+        "max_ms": 841.2278749747202,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 211,
+        "mean_stage_ms": {
+          "P": 148.91851665452123,
+          "O": 378.96958750789054,
+          "C": 0.00317917438223958,
+          "T": 153.4616
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "03",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 845.7404916756786,
+        "median_ms": 855.4209583089687,
+        "sd_ms": 60.41837282400789,
+        "min_ms": 746.3887083576992,
+        "max_ms": 929.2945833294652,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 3228347,
+        "mean_stage_ms": {
+          "P": 195.8249,
+          "O": 254.9976,
+          "C": 0.0027,
+          "T": 124.1953
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "04",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 0,
+        "errors": 10,
+        "no_text": 0,
+        "success_rate": 0.0,
+        "mean_ms": null,
+        "median_ms": null,
+        "sd_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "failure_mean_ms": 5610.413862514542,
+        "mean_upload_body_bytes": null,
+        "mean_stage_ms": {},
+        "distinct_outputs": 0,
+        "failed_reasons": {
+          "本地翻译失败：译文生成达到长度上限；未把截断文本当成成功结果\n失败记录已保存至 ios-runs.jsonl。": 10
+        }
+      },
+      {
+        "sample_id": "04",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 0,
+        "errors": 10,
+        "no_text": 0,
+        "success_rate": 0.0,
+        "mean_ms": null,
+        "median_ms": null,
+        "sd_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "failure_mean_ms": 4062.575175013626,
+        "mean_upload_body_bytes": null,
+        "mean_stage_ms": {},
+        "distinct_outputs": 0,
+        "failed_reasons": {
+          "HTTP 422：译文生成达到长度上限，未把截断文本当成成功结果\n失败记录已保存至 ios-runs.jsonl。": 10
+        }
+      },
+      {
+        "sample_id": "04",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 0,
+        "errors": 10,
+        "no_text": 0,
+        "success_rate": 0.0,
+        "mean_ms": null,
+        "median_ms": null,
+        "sd_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "failure_mean_ms": 4156.114125001477,
+        "mean_upload_body_bytes": null,
+        "mean_stage_ms": {},
+        "distinct_outputs": 0,
+        "failed_reasons": {
+          "HTTP 422：译文生成达到长度上限，未把截断文本当成成功结果\n失败记录已保存至 ios-runs.jsonl。": 10
+        }
+      },
+      {
+        "sample_id": "04",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 0,
+        "errors": 10,
+        "no_text": 0,
+        "success_rate": 0.0,
+        "mean_ms": null,
+        "median_ms": null,
+        "sd_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "failure_mean_ms": 4057.8455125098117,
+        "mean_upload_body_bytes": null,
+        "mean_stage_ms": {},
+        "distinct_outputs": 0,
+        "failed_reasons": {
+          "HTTP 422：译文生成达到长度上限，未把截断文本当成成功结果\n失败记录已保存至 ios-runs.jsonl。": 10
+        }
+      },
+      {
+        "sample_id": "05",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 6169.963525008643,
+        "median_ms": 6113.3214166911785,
+        "sd_ms": 162.61739249547435,
+        "min_ms": 6014.695833320729,
+        "max_ms": 6560.851416666992,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 135.50720832427032,
+          "O": 1407.350437506102,
+          "C": 0.005866651190444827,
+          "T": 4627.0933249848895
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "05",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 4964.099604182411,
+        "median_ms": 4967.981312482152,
+        "sd_ms": 22.94154130684664,
+        "min_ms": 4915.043458342552,
+        "max_ms": 4992.412583320402,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2385181,
+        "mean_stage_ms": {
+          "P": 137.05189167521894,
+          "O": 1061.4279999999999,
+          "C": 0.004,
+          "T": 3524.7972
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "05",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 5210.212845844217,
+        "median_ms": 5203.406812535832,
+        "sd_ms": 51.3939882188917,
+        "min_ms": 5136.985958379228,
+        "max_ms": 5295.547458343208,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 1838,
+        "mean_stage_ms": {
+          "P": 136.57234166166745,
+          "O": 1445.7939166633878,
+          "C": 0.00585417146794498,
+          "T": 3555.0788
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "05",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 4775.090041663498,
+        "median_ms": 4775.418604171136,
+        "sd_ms": 59.94222937193816,
+        "min_ms": 4687.038749980275,
+        "max_ms": 4877.298666688148,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 1724481,
+        "mean_stage_ms": {
+          "P": 168.0046,
+          "O": 1024.618,
+          "C": 0.0039000000000000003,
+          "T": 3409.7475
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      }
+    ],
+    "output_consistency": {
+      "01": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "02": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "03": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "04": {
+        "observed_modes": [],
+        "distinct_ocr_outputs": 0,
+        "distinct_translation_outputs": 0
+      },
+      "05": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 2,
+        "distinct_translation_outputs": 2
+      }
+    },
+    "thermal_transitions": {
+      "0->0": 200
+    },
+    "low_power_trials": 0,
+    "nonforeground_trials": 0,
+    "battery_states": [
+      2
+    ],
+    "cooldown_seconds": 0,
+    "metadata": {
+      "app_build": "4",
+      "app_version": "0.3.0",
+      "conditions": {
+        "application_state": 0,
+        "battery_level": 0.75,
+        "battery_state": 2,
+        "low_power_mode": false,
+        "thermal_state": 0
+      },
+      "environment": "ios-physical-device-27.2.1",
+      "server_model": {
+        "decoding": "greedy-no-cache-128-v1",
+        "ocr": "rapidocr-onnxruntime-1.4.4",
+        "ocr_manifest_sha256": "ed9e91e088a9cc5a2a9e1408bd41614ff28afc685212fda2a1cfb5793d74639b",
+        "preprocess": "exif-rgb-max1600-png-v1",
+        "translation": "Xenova/opus-mt-en-zh@046f55a",
+        "translation_execution": "cpu-unfused-deterministic-v1",
+        "translation_manifest_sha256": "63909f657650eb48451b76daf24b3f9ff9209b2f6f4fe45fbf9af3212c5fd9e1"
+      },
+      "started_at": "2026-11-27T14:57:57Z",
+      "timing": "Production PipelineRunner; excludes model preparation, health, file reads, logging, UI and inter-run pause"
+    },
+    "finished_at": "2026-11-27T15:14:58Z",
+    "input_sha256": {
+      "01": "f98d91c6117e47495458edbedc1040ee61346e91dd87ea1ad4dd02e7c34c8cde",
+      "02": "4d0af9a72fcd56f0fc51e8aec4a2ec6f0d9b1edf40b63e3f6ca17af712ae7341",
+      "03": "ed59f2ab7b8d86519c50d36b85da14d4705b4e894487950fc8fb8f7400f04c74",
+      "04": "a0f537b438ab4e90f902dd80c53240e9959475caab18bb755ccdf6ee0d56b85d",
+      "05": "c402487d2d7887daf9d11749d38a5af29ac9629db63fddae3d445d19930d9ff4"
+    },
+    "raw_trials_sha256": "dac9ea858032f6e53112f4f1f0a71906b006bfa5ad09c9035ed299dbf9d4c7e3",
+    "interpretation": "SUCCESS means pipeline completion, not correct translation. Latency summaries exclude warmup, ERROR and NO_TEXT. S3 preprocessing may change OCR text and translation workload."
+  },
+  "B": {
+    "batch_id": "iphone15pm-baseline-20261128-01",
+    "phase": "formal",
+    "formal_attempts": 200,
+    "warmup_attempts": 20,
+    "successes": 160,
+    "errors": 40,
+    "groups": [
+      {
+        "sample_id": "01",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1044.5725249999668,
+        "median_ms": 1021.7713750025723,
+        "sd_ms": 76.05077797624804,
+        "min_ms": 1001.1280833277851,
+        "max_ms": 1256.803750002291,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 116.86612083285581,
+          "O": 426.96560000476893,
+          "C": 0.004166664439253509,
+          "T": 500.7342749973759
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "01",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 2498.7785416597035,
+        "median_ms": 2156.4724375202786,
+        "sd_ms": 679.529923745467,
+        "min_ms": 1824.6444583055563,
+        "max_ms": 3518.8128749723546,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2173522,
+        "mean_stage_ms": {
+          "P": 116.63479166454636,
+          "O": 321.5525,
+          "C": 0.002,
+          "T": 401.058
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "01",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1192.798395830323,
+        "median_ms": 1157.2261874971446,
+        "sd_ms": 144.17699907808768,
+        "min_ms": 1032.8683749830816,
+        "max_ms": 1480.4039583250415,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 293,
+        "mean_stage_ms": {
+          "P": 120.01511250273325,
+          "O": 429.9436999950558,
+          "C": 0.003995833685621619,
+          "T": 422.5353
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "01",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1023.8930416700896,
+        "median_ms": 1030.7438125018962,
+        "sd_ms": 46.17398980424282,
+        "min_ms": 935.4858750011772,
+        "max_ms": 1081.3975833298173,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 224355,
+        "mean_stage_ms": {
+          "P": 100.8109,
+          "O": 291.7533,
+          "C": 0.002,
+          "T": 396.1406
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "02",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1019.5392499968875,
+        "median_ms": 999.0387083526002,
+        "sd_ms": 92.70261354220082,
+        "min_ms": 958.4478333126754,
+        "max_ms": 1277.2945833276026,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 172.16379166929983,
+          "O": 496.28692916594446,
+          "C": 0.003841670695692301,
+          "T": 351.08169583254494
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "02",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 3279.8911499994574,
+        "median_ms": 3132.725395829766,
+        "sd_ms": 608.7048418326974,
+        "min_ms": 2615.1677499874495,
+        "max_ms": 4564.045250008348,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 4458211,
+        "mean_stage_ms": {
+          "P": 172.02186666836496,
+          "O": 366.5031,
+          "C": 0.002,
+          "T": 279.4406
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "02",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1300.7167958305217,
+        "median_ms": 1261.1287083127536,
+        "sd_ms": 352.05458882159274,
+        "min_ms": 967.9537499905564,
+        "max_ms": 2176.969874999486,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 248,
+        "mean_stage_ms": {
+          "P": 176.75275833171327,
+          "O": 503.323770838324,
+          "C": 0.0036708370316773653,
+          "T": 304.0838
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "02",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1525.3068458318012,
+        "median_ms": 1419.661999985692,
+        "sd_ms": 287.1160538591093,
+        "min_ms": 1307.4776666471735,
+        "max_ms": 2235.037333332002,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 1251154,
+        "mean_stage_ms": {
+          "P": 128.5797,
+          "O": 340.5821,
+          "C": 0.0022,
+          "T": 279.504
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "03",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 666.9636083359364,
+        "median_ms": 663.878104169271,
+        "sd_ms": 13.71391561031067,
+        "min_ms": 649.363208329305,
+        "max_ms": 689.3970833334606,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 155.44232917018235,
+          "O": 370.82320416229777,
+          "C": 0.003658331115730107,
+          "T": 140.69191667076666
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "03",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 2229.3179000000237,
+        "median_ms": 2004.6424166794168,
+        "sd_ms": 481.87965365080703,
+        "min_ms": 1774.756333354162,
+        "max_ms": 3105.1532916608267,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2690868,
+        "mean_stage_ms": {
+          "P": 155.26708333345596,
+          "O": 289.1468,
+          "C": 0.0019,
+          "T": 123.7827
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "03",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 702.9161375045078,
+        "median_ms": 702.0562291727401,
+        "sd_ms": 10.756459882371402,
+        "min_ms": 684.5256666711066,
+        "max_ms": 721.8989583197981,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 211,
+        "mean_stage_ms": {
+          "P": 156.99913332937285,
+          "O": 366.4595833281055,
+          "C": 0.0037333316868171096,
+          "T": 148.6839
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "03",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 2551.571950005018,
+        "median_ms": 2490.97987501591,
+        "sd_ms": 318.7067148386099,
+        "min_ms": 2115.968416677788,
+        "max_ms": 3040.2877500164323,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 3228347,
+        "mean_stage_ms": {
+          "P": 198.9954,
+          "O": 255.4192,
+          "C": 0.0015,
+          "T": 123.3696
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "04",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 0,
+        "errors": 10,
+        "no_text": 0,
+        "success_rate": 0.0,
+        "mean_ms": null,
+        "median_ms": null,
+        "sd_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "failure_mean_ms": 7441.601204170729,
+        "mean_upload_body_bytes": null,
+        "mean_stage_ms": {},
+        "distinct_outputs": 0,
+        "failed_reasons": {
+          "本地翻译失败：译文生成达到长度上限；未把截断文本当成成功结果\n失败记录已保存至 ios-runs.jsonl。": 10
+        }
+      },
+      {
+        "sample_id": "04",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 0,
+        "errors": 10,
+        "no_text": 0,
+        "success_rate": 0.0,
+        "mean_ms": null,
+        "median_ms": null,
+        "sd_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "failure_mean_ms": 6303.93132083118,
+        "mean_upload_body_bytes": null,
+        "mean_stage_ms": {},
+        "distinct_outputs": 0,
+        "failed_reasons": {
+          "HTTP 422：译文生成达到长度上限，未把截断文本当成成功结果\n失败记录已保存至 ios-runs.jsonl。": 9,
+          "The network connection was lost.\n失败记录已保存至 ios-runs.jsonl。": 1
+        }
+      },
+      {
+        "sample_id": "04",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 0,
+        "errors": 10,
+        "no_text": 0,
+        "success_rate": 0.0,
+        "mean_ms": null,
+        "median_ms": null,
+        "sd_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "failure_mean_ms": 4238.54510000383,
+        "mean_upload_body_bytes": null,
+        "mean_stage_ms": {},
+        "distinct_outputs": 0,
+        "failed_reasons": {
+          "HTTP 422：译文生成达到长度上限，未把截断文本当成成功结果\n失败记录已保存至 ios-runs.jsonl。": 10
+        }
+      },
+      {
+        "sample_id": "04",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 0,
+        "errors": 10,
+        "no_text": 0,
+        "success_rate": 0.0,
+        "mean_ms": null,
+        "median_ms": null,
+        "sd_ms": null,
+        "min_ms": null,
+        "max_ms": null,
+        "failure_mean_ms": 6032.891387495329,
+        "mean_upload_body_bytes": null,
+        "mean_stage_ms": {},
+        "distinct_outputs": 0,
+        "failed_reasons": {
+          "HTTP 422：译文生成达到长度上限，未把截断文本当成成功结果\n失败记录已保存至 ios-runs.jsonl。": 10
+        }
+      },
+      {
+        "sample_id": "05",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 6652.597575003165,
+        "median_ms": 6490.427666663891,
+        "sd_ms": 775.7353630018104,
+        "min_ms": 6000.299000006635,
+        "max_ms": 8702.570666675456,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 146.2699999974575,
+          "O": 1572.162104176823,
+          "C": 0.007562496466562152,
+          "T": 4934.151216663304
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "05",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 6093.342679168563,
+        "median_ms": 5863.399687499623,
+        "sd_ms": 488.2424125734416,
+        "min_ms": 5736.393625003984,
+        "max_ms": 7194.118791667279,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2385181,
+        "mean_stage_ms": {
+          "P": 143.9591374975862,
+          "O": 1063.0896,
+          "C": 0.004,
+          "T": 3528.5525
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "05",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 5334.009320827317,
+        "median_ms": 5331.302041638992,
+        "sd_ms": 70.63707077282028,
+        "min_ms": 5208.474083337933,
+        "max_ms": 5444.987083319575,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 1838,
+        "mean_stage_ms": {
+          "P": 148.94797500455752,
+          "O": 1537.1790416713338,
+          "C": 0.007583340629935265,
+          "T": 3540.9094
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "05",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 5498.650900000939,
+        "median_ms": 5498.55675001163,
+        "sd_ms": 131.2877743001127,
+        "min_ms": 5338.780249992851,
+        "max_ms": 5821.483374980744,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 1724481,
+        "mean_stage_ms": {
+          "P": 163.6864,
+          "O": 1028.8156999999999,
+          "C": 0.0038,
+          "T": 3405.7749
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      }
+    ],
+    "output_consistency": {
+      "01": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "02": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "03": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "04": {
+        "observed_modes": [],
+        "distinct_ocr_outputs": 0,
+        "distinct_translation_outputs": 0
+      },
+      "05": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 2,
+        "distinct_translation_outputs": 2
+      }
+    },
+    "thermal_transitions": {
+      "0->0": 199,
+      "0->1": 1
+    },
+    "low_power_trials": 0,
+    "nonforeground_trials": 2,
+    "battery_states": [
+      2
+    ],
+    "cooldown_seconds": 190,
+    "metadata": {
+      "app_build": "5",
+      "app_version": "0.3.0",
+      "conditions": {
+        "application_state": 0,
+        "battery_level": 0.949999988079071,
+        "battery_state": 2,
+        "low_power_mode": false,
+        "thermal_state": 0
+      },
+      "environment": "ios-physical-device-26.6.2",
+      "server_model": {
+        "decoding": "greedy-no-cache-128-v1",
+        "ocr": "rapidocr-onnxruntime-1.4.4",
+        "ocr_manifest_sha256": "ed9e91e088a9cc5a2a9e1408bd41614ff28afc685212fda2a1cfb5793d74639b",
+        "preprocess": "exif-rgb-max1600-png-v1",
+        "translation": "Xenova/opus-mt-en-zh@046f55a",
+        "translation_execution": "cpu-unfused-deterministic-v1",
+        "translation_manifest_sha256": "63909f657650eb48451b76daf24b3f9ff9209b2f6f4fe45fbf9af3212c5fd9e1"
+      },
+      "started_at": "2026-11-28T08:53:55Z",
+      "timing": "Production PipelineRunner; excludes model preparation, health, file reads, logging, UI and inter-run pause"
+    },
+    "finished_at": "2026-11-28T09:17:25Z",
+    "input_sha256": {
+      "01": "f98d91c6117e47495458edbedc1040ee61346e91dd87ea1ad4dd02e7c34c8cde",
+      "02": "4d0af9a72fcd56f0fc51e8aec4a2ec6f0d9b1edf40b63e3f6ca17af712ae7341",
+      "03": "ed59f2ab7b8d86519c50d36b85da14d4705b4e894487950fc8fb8f7400f04c74",
+      "04": "a0f537b438ab4e90f902dd80c53240e9959475caab18bb755ccdf6ee0d56b85d",
+      "05": "c402487d2d7887daf9d11749d38a5af29ac9629db63fddae3d445d19930d9ff4"
+    },
+    "raw_trials_sha256": "bfcff319df14ded1355aceef3626d005e509049a6bccb9880a1c62767a46b5f2",
+    "interpretation": "SUCCESS means pipeline completion, not correct translation. Latency summaries exclude warmup, ERROR and NO_TEXT. S3 preprocessing may change OCR text and translation workload."
+  },
+  "C": {
+    "batch_id": "iphone15pm-expanded-20261128-03",
+    "phase": "formal",
+    "formal_attempts": 320,
+    "warmup_attempts": 32,
+    "successes": 320,
+    "errors": 0,
+    "groups": [
+      {
+        "sample_id": "06",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 575.2955624979222,
+        "median_ms": 575.828166663996,
+        "sd_ms": 6.346280809810881,
+        "min_ms": 562.2814166708849,
+        "max_ms": 583.1275416712742,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 125.65542500524316,
+          "O": 309.4546874985099,
+          "C": 0.004049998824484646,
+          "T": 140.17746249737684
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "06",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1927.428787498502,
+        "median_ms": 1676.7079999990528,
+        "sd_ms": 516.7959097629313,
+        "min_ms": 1434.1026666515972,
+        "max_ms": 2826.3268749869894,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 1824869,
+        "mean_stage_ms": {
+          "P": 123.38587916456163,
+          "O": 256.9243,
+          "C": 0.0018,
+          "T": 121.4567
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "06",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 628.0191999976523,
+        "median_ms": 613.2301458274014,
+        "sd_ms": 38.25178966134897,
+        "min_ms": 596.4232083351817,
+        "max_ms": 701.2361666711513,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 211,
+        "mean_stage_ms": {
+          "P": 123.84079583862331,
+          "O": 307.9754583333852,
+          "C": 0.003816667594946921,
+          "T": 149.145
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "06",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 686.0124125058064,
+        "median_ms": 657.7569166693138,
+        "sd_ms": 101.78390371633694,
+        "min_ms": 585.7357916538604,
+        "max_ms": 890.7634583301842,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 225464,
+        "mean_stage_ms": {
+          "P": 113.6493,
+          "O": 222.33769999999998,
+          "C": 0.002,
+          "T": 121.9253
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "07",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 556.1146624997491,
+        "median_ms": 553.1026249955175,
+        "sd_ms": 9.74120633079365,
+        "min_ms": 548.5334166733082,
+        "max_ms": 582.2529583238065,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 60.15205417352263,
+          "O": 160.57672499737237,
+          "C": 0.0037541729398071766,
+          "T": 335.3798416676
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "07",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1014.4390583300265,
+        "median_ms": 981.8486250005662,
+        "sd_ms": 103.87533674822924,
+        "min_ms": 893.871374981245,
+        "max_ms": 1260.629041644279,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 817324,
+        "mean_stage_ms": {
+          "P": 59.12215000134893,
+          "O": 156.6547,
+          "C": 0.002,
+          "T": 276.3662
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "07",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 690.473908331478,
+        "median_ms": 629.8309999983758,
+        "sd_ms": 115.85866421490651,
+        "min_ms": 568.099791649729,
+        "max_ms": 882.0701249933336,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 236,
+        "mean_stage_ms": {
+          "P": 61.504266670090146,
+          "O": 159.55355416517705,
+          "C": 0.003737490624189377,
+          "T": 304.7651
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "07",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 588.5751124966191,
+        "median_ms": 588.6852083203848,
+        "sd_ms": 46.11506351248441,
+        "min_ms": 514.2353750125039,
+        "max_ms": 685.528083355166,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 130565,
+        "mean_stage_ms": {
+          "P": 44.576,
+          "O": 133.5225,
+          "C": 0.002,
+          "T": 275.877
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "08",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 532.2526458330685,
+        "median_ms": 530.553583332221,
+        "sd_ms": 8.568144992928804,
+        "min_ms": 523.3572916768026,
+        "max_ms": 548.0295833258424,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 135.3253041714197,
+          "O": 297.25637916708365,
+          "C": 0.0035791628761217,
+          "T": 99.66477500274777
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "08",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1968.1243166647619,
+        "median_ms": 1876.516750009614,
+        "sd_ms": 396.07618805810375,
+        "min_ms": 1596.143958333414,
+        "max_ms": 2889.463833300397,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2737881,
+        "mean_stage_ms": {
+          "P": 133.92273749632295,
+          "O": 246.5025,
+          "C": 0.0021,
+          "T": 86.0158
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "08",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 573.9570791571168,
+        "median_ms": 575.1668124867138,
+        "sd_ms": 11.421961852099617,
+        "min_ms": 547.896749980282,
+        "max_ms": 591.2209166854154,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 170,
+        "mean_stage_ms": {
+          "P": 134.5167958352249,
+          "O": 295.79531666240655,
+          "C": 0.0035125005524605513,
+          "T": 112.999
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "08",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1796.0661374905612,
+        "median_ms": 1562.7125416649505,
+        "sd_ms": 573.7448198216288,
+        "min_ms": 1239.1231666551903,
+        "max_ms": 3038.865624985192,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 1971066,
+        "mean_stage_ms": {
+          "P": 118.4345,
+          "O": 211.0343,
+          "C": 0.0018,
+          "T": 86.1476
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "09",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 655.6802999955835,
+        "median_ms": 654.6694583230419,
+        "sd_ms": 4.155052690666398,
+        "min_ms": 650.1242916565388,
+        "max_ms": 662.530916655669,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 140.492795832688,
+          "O": 359.3747416656697,
+          "C": 0.004541664384305477,
+          "T": 155.80583750561345
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "09",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1681.2356999900658,
+        "median_ms": 1552.1739374817116,
+        "sd_ms": 255.70126363103412,
+        "min_ms": 1489.947124995524,
+        "max_ms": 2150.07337499992,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2091316,
+        "mean_stage_ms": {
+          "P": 134.4787083362462,
+          "O": 287.13300000000004,
+          "C": 0.002,
+          "T": 134.2374
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "09",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 707.58075833146,
+        "median_ms": 696.3762083469192,
+        "sd_ms": 35.404768324348986,
+        "min_ms": 676.764166681096,
+        "max_ms": 794.893874990521,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 202,
+        "mean_stage_ms": {
+          "P": 141.33708749432117,
+          "O": 360.11129166872706,
+          "C": 0.004087502020411193,
+          "T": 161.7902
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "09",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 828.1021291739307,
+        "median_ms": 815.596041677054,
+        "sd_ms": 96.76407360601259,
+        "min_ms": 719.0175416762941,
+        "max_ms": 1025.19637500518,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 266859,
+        "mean_stage_ms": {
+          "P": 135.2413,
+          "O": 254.6305,
+          "C": 0.0019,
+          "T": 137.3245
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "10",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 611.7997166700661,
+        "median_ms": 607.8862708236557,
+        "sd_ms": 10.218964111092202,
+        "min_ms": 602.7052916761022,
+        "max_ms": 635.8931249997113,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 167.16449584055226,
+          "O": 343.90529999509454,
+          "C": 0.004062493098899722,
+          "T": 100.7232458301587
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "10",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 2464.9090666585835,
+        "median_ms": 2134.0513125032885,
+        "sd_ms": 554.9352137016178,
+        "min_ms": 1921.5733333257958,
+        "max_ms": 3596.2923750048503,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2851055,
+        "mean_stage_ms": {
+          "P": 166.42631666909438,
+          "O": 280.08230000000003,
+          "C": 0.0016,
+          "T": 86.1097
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "10",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 668.4016874962253,
+        "median_ms": 646.4144166675396,
+        "sd_ms": 43.951331200035966,
+        "min_ms": 622.1117083332501,
+        "max_ms": 747.2076249832753,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 169,
+        "mean_stage_ms": {
+          "P": 166.77900833601598,
+          "O": 340.55127083556727,
+          "C": 0.0038583355490118265,
+          "T": 110.1868
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "10",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 5228.514845832251,
+        "median_ms": 4694.461249993765,
+        "sd_ms": 1345.1760046191052,
+        "min_ms": 3982.137833343586,
+        "max_ms": 7629.0618749917485,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 8436587,
+        "mean_stage_ms": {
+          "P": 228.3774,
+          "O": 233.03,
+          "C": 0.0017000000000000001,
+          "T": 133.8291
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "11",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 671.088233331102,
+        "median_ms": 670.3529166552471,
+        "sd_ms": 7.097188835872452,
+        "min_ms": 662.221041682642,
+        "max_ms": 688.1294583145063,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 170.65807500039227,
+          "O": 313.7332875019638,
+          "C": 0.0037125020753592253,
+          "T": 186.6905249946285
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "11",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 2700.9988916601287,
+        "median_ms": 2776.8889583385317,
+        "sd_ms": 505.4052299265833,
+        "min_ms": 2005.6515000178479,
+        "max_ms": 3473.324083315674,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 3379560,
+        "mean_stage_ms": {
+          "P": 171.0800791712245,
+          "O": 260.887,
+          "C": 0.002,
+          "T": 156.4955
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "11",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 695.3527791629313,
+        "median_ms": 694.7647708293516,
+        "sd_ms": 9.332784666542635,
+        "min_ms": 681.9090833305381,
+        "max_ms": 708.663625002373,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 209,
+        "mean_stage_ms": {
+          "P": 171.85374166001566,
+          "O": 312.18485833669547,
+          "C": 0.003795832162722945,
+          "T": 182.5014
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "11",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 4826.0226791666355,
+        "median_ms": 4206.156208339962,
+        "sd_ms": 1508.9527572431623,
+        "min_ms": 3463.1989166373387,
+        "max_ms": 8271.601125015877,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 7165548,
+        "mean_stage_ms": {
+          "P": 155.5583,
+          "O": 231.9236,
+          "C": 0.002,
+          "T": 157.0951
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "14",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1154.959762498038,
+        "median_ms": 1150.913812496583,
+        "sd_ms": 10.7595977095536,
+        "min_ms": 1144.6027083438821,
+        "max_ms": 1179.0575833292678,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 156.53681666881312,
+          "O": 377.6404666597955,
+          "C": 0.004204167635180056,
+          "T": 620.7750291650882
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "14",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 2555.732279163203,
+        "median_ms": 2366.0718125174753,
+        "sd_ms": 333.50370393948623,
+        "min_ms": 2275.9241250169,
+        "max_ms": 3125.5212083051447,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 3116042,
+        "mean_stage_ms": {
+          "P": 154.89653749391437,
+          "O": 307.6245,
+          "C": 0.0019,
+          "T": 489.8419
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "14",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1333.9518916676752,
+        "median_ms": 1340.8155833312776,
+        "sd_ms": 101.97120247422347,
+        "min_ms": 1127.0863333484158,
+        "max_ms": 1461.062791669974,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 288,
+        "mean_stage_ms": {
+          "P": 157.54753749642987,
+          "O": 378.72007917030714,
+          "C": 0.004220838309265673,
+          "T": 517.9816999999999
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "14",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 4709.318845823873,
+        "median_ms": 4454.303874983452,
+        "sd_ms": 632.6985908482284,
+        "min_ms": 4224.619125016034,
+        "max_ms": 6361.838041630108,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 7749289,
+        "mean_stage_ms": {
+          "P": 200.4781,
+          "O": 270.4839,
+          "C": 0.002,
+          "T": 415.76959999999997
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "15",
+        "mode": "S0",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1518.5108499979833,
+        "median_ms": 1513.571145827882,
+        "sd_ms": 17.29999844563533,
+        "min_ms": 1498.3395416929852,
+        "max_ms": 1556.2290833331645,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 0,
+        "mean_stage_ms": {
+          "P": 149.44240417098626,
+          "O": 569.1891124995891,
+          "C": 0.0053041643695905805,
+          "T": 799.8706791637233
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "15",
+        "mode": "S1",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 2609.4320458272705,
+        "median_ms": 2532.632125003147,
+        "sd_ms": 352.36780228518495,
+        "min_ms": 2312.140541645931,
+        "max_ms": 3512.9867083160207,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2667683,
+        "mean_stage_ms": {
+          "P": 146.94853749824688,
+          "O": 458.8332,
+          "C": 0.0021,
+          "T": 639.5399
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "15",
+        "mode": "S2",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 1568.5559666686459,
+        "median_ms": 1504.3535208387766,
+        "sd_ms": 140.5522969775912,
+        "min_ms": 1431.283291633008,
+        "max_ms": 1864.5928333280608,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 483,
+        "mean_stage_ms": {
+          "P": 147.079120829585,
+          "O": 573.6087541677989,
+          "C": 0.0050458358600735664,
+          "T": 667.3811000000001
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      },
+      {
+        "sample_id": "15",
+        "mode": "S3",
+        "attempts": 10,
+        "successes": 10,
+        "errors": 0,
+        "no_text": 0,
+        "success_rate": 1.0,
+        "mean_ms": 2679.1418916691327,
+        "median_ms": 2590.8136874932097,
+        "sd_ms": 274.61716865359995,
+        "min_ms": 2340.012166678207,
+        "max_ms": 3233.8568750128616,
+        "failure_mean_ms": null,
+        "mean_upload_body_bytes": 2733688,
+        "mean_stage_ms": {
+          "P": 182.4546,
+          "O": 424.8678,
+          "C": 0.002,
+          "T": 641.6283
+        },
+        "distinct_outputs": 1,
+        "failed_reasons": {}
+      }
+    ],
+    "output_consistency": {
+      "06": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "07": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "08": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "09": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "10": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 2,
+        "distinct_translation_outputs": 2
+      },
+      "11": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      },
+      "14": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 2,
+        "distinct_translation_outputs": 2
+      },
+      "15": {
+        "observed_modes": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "distinct_ocr_outputs": 1,
+        "distinct_translation_outputs": 1
+      }
+    },
+    "thermal_transitions": {
+      "0->0": 320
+    },
+    "low_power_trials": 0,
+    "nonforeground_trials": 0,
+    "battery_states": [
+      3
+    ],
+    "cooldown_seconds": 0,
+    "metadata": {
+      "app_build": "5",
+      "app_version": "0.3.0",
+      "conditions": {
+        "application_state": 0,
+        "battery_level": 1,
+        "battery_state": 3,
+        "low_power_mode": false,
+        "thermal_state": 0
+      },
+      "environment": "ios-physical-device-26.6.2",
+      "server_model": {
+        "decoding": "greedy-no-cache-128-v1",
+        "ocr": "rapidocr-onnxruntime-1.4.4",
+        "ocr_manifest_sha256": "ed9e91e088a9cc5a2a9e1408bd41614ff28afc685212fda2a1cfb5793d74639b",
+        "preprocess": "exif-rgb-max1600-png-v1",
+        "translation": "Xenova/opus-mt-en-zh@046f55a",
+        "translation_execution": "cpu-unfused-deterministic-v1",
+        "translation_manifest_sha256": "63909f657650eb48451b76daf24b3f9ff9209b2f6f4fe45fbf9af3212c5fd9e1"
+      },
+      "started_at": "2026-11-28T09:31:58Z",
+      "timing": "Production PipelineRunner; excludes model preparation, health, file reads, logging, UI and inter-run pause"
+    },
+    "finished_at": "2026-11-28T09:54:19Z",
+    "input_sha256": {
+      "06": "8b0d02eecb6f9a721bbaaa655f0df7afa19cc1838eb644ad8ae9f913a6ef26a0",
+      "07": "ffd987bc2e1cd1fb8ff4110a81b80e9045db61a57fcfa1926231f9a9d5615d46",
+      "08": "1299733a018ffc538e43cddb355d42ef015eab84a46584b068fd3689be31f9c2",
+      "09": "d80230848344b315f09c1ff13be6b80728adf6edc319ffb09a60ef5e01f82e2a",
+      "10": "73fae61bd10906c77682dcafee303b87881591d92244ca4edaa84ad19e1de166",
+      "11": "4a3e7c3651bc50ad91855f99064222f4d7ec1160c3566459170309f2babe7355",
+      "14": "6d29130101a122744604072aa3d7e5eb3cc9b483fff2be590934b51e7f5f118e",
+      "15": "a152be12505d42c8734886aeda6825395580e8639fedde927c503e5a5b63d2ca"
+    },
+    "raw_trials_sha256": "173bd75999c88cffd66c98b38ac0488e66ab42e6ba2d81872cdebca6fb1e9f05",
+    "interpretation": "SUCCESS means pipeline completion, not correct translation. Latency summaries exclude warmup, ERROR and NO_TEXT. S3 preprocessing may change OCR text and translation workload."
+  }
+}

@@ -22,6 +22,8 @@ struct ContentView: View {
     @State private var logURL: URL?
     @State private var selfTestStarted = false
     private let runner = PipelineRunner()
+    private var automatedLinkProbe: Bool { ProcessInfo.processInfo.arguments.contains("--probe-address") }
+
 
     private var environment: String {
         #if targetEnvironment(simulator)
@@ -33,6 +35,10 @@ struct ContentView: View {
     var body: some View {
         NavigationStack {
             Form {
+                // Keep the automated probe visible: Form may defer offscreen section tasks.
+                if automatedLinkProbe {
+                    LinkProbeView(busy: $busy, serverAddress: address, environment: environment)
+                }
                 Section("1 · 设备与服务器（S0 可不连接）") {
                     TextField("实验设备名称：15 Pro Max / 16 Pro", text: $deviceLabel)
                     TextField("http://电脑IP:8765", text: $address)
@@ -132,9 +138,18 @@ struct ContentView: View {
                 if let logURL {
                     Section { ShareLink("导出测量日志（不含原文与译文）", item: logURL) }
                 }
+                if !automatedLinkProbe {
+                    LinkProbeView(busy: $busy, serverAddress: address, environment: environment)
+                }
             }.navigationTitle("拍照翻译实验")
             .task {
                 let args = ProcessInfo.processInfo.arguments
+                if !selfTestStarted, args.contains("--feature-self-test") {
+                    selfTestStarted = true; busy = true; message = "正在验证图像特征与提取开销…"
+                    let result = await ImageFeatureSelfTest.run(environment: environment)
+                    message = result.0; logURL = result.1
+                    busy = false; return
+                }
                 if !selfTestStarted, let index = args.firstIndex(of: "--benchmark-config"), index + 1 < args.count {
                     selfTestStarted = true; busy = true
                     message = await BenchmarkRunner.run(configName: args[index + 1], environment: environment) { message = $0 }

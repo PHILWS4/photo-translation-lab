@@ -101,15 +101,21 @@ def summarize(directory):
 def render_html(summary):
     def number(value):
         return '—' if value is None else f'{value:,.1f}'
+    phase_label = '试跑' if summary['phase'] == 'pilot' else '正式测量'
+    sample_count = len(summary['input_sha256'])
+    different = [sample for sample, value in summary['output_consistency'].items()
+                 if value['distinct_ocr_outputs'] > 1 or value['distinct_translation_outputs'] > 1]
+    consistency_note = ('成功记录中存在多种 OCR 或译文输出的图片：' + '、'.join(different) + '。'
+                        if different else '成功记录中暂未观察到同图输出差异；不代表识别或译文正确。')
     rows = ''.join('<tr>' + ''.join(f'<td>{html.escape(str(v))}</td>' for v in [g['sample_id'], g['mode'],
         f"{g['successes']}/{g['attempts']}", number(g['mean_ms']), number(g['median_ms']), number(g['sd_ms']),
         number(g['mean_upload_body_bytes']), number(g['failure_mean_ms'])]) + '</tr>' for g in summary['groups'])
     return f'''<!doctype html><html lang="zh"><meta charset="utf-8"><title>真机实验结果</title>
 <style>body{{font:16px/1.6 -apple-system,sans-serif;max-width:1100px;margin:40px auto;padding:0 20px;color:#172b4d}}table{{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}}th,td{{padding:9px;border-bottom:1px solid #dbe3ee;text-align:right}}th{{background:#edf3fa}}h1{{font-size:26px}}.note{{padding:16px;background:#fff4dc}}img{{width:100%}}</style>
-<h1>iPhone 16 Pro 四种计算划分实验</h1><p>批次 {html.escape(summary['batch_id'])}。正式 {summary['formal_attempts']} 次，预热 {summary['warmup_attempts']} 次；返回结果 {summary['successes']} 次，错误 {summary['errors']} 次。</p>
-<p class="note">成功仅表示流水线返回结果，不代表译文正确。失败与预热未计入成功耗时。图片 04 的生成上限失败保留；图片 05 的 S3 识别文本与其他方案有差异，耗时比较包含工作量差异。仅代表本设备、本局域网与这五张图片。</p>
+<h1>iOS 真机四种计算划分实验</h1><p>批次 {html.escape(summary['batch_id'])}。{sample_count} 张图片，{phase_label} {summary['formal_attempts']} 次，预热 {summary['warmup_attempts']} 次；返回结果 {summary['successes']} 次，错误 {summary['errors']} 次，未识别到文字 {sum(g['no_text'] for g in summary['groups'])} 次。</p>
+<p class="note">成功仅表示流水线返回结果，不代表译文正确。失败、未识别到文字与预热未计入成功耗时。{html.escape(consistency_note)} 耗时比较可能包含识别工作量差异。仅代表本批次设备、网络和输入；试跑不能替代正式重复实验。</p>
 <table><thead><tr><th>图片</th><th>方案</th><th>成功/次数</th><th>成功均值 ms</th><th>成功中位数 ms</th><th>样本标准差 ms</th><th>成功上传 body B</th><th>失败均值 ms</th></tr></thead><tbody>{rows}</tbody></table>
-<p>01 禁止拍照；02 门禁告示；03 草坪告示；04 球场规则；05 酒店须知。</p>
+<p>图片编号与哈希见同目录 summary.json；来源及用途按本批次数据清单核对。</p>
 <p>本次测量不含读图、模型准备、健康检查、日志、界面显示或轮次间隔；不含能耗测量。HTTP 请求体大小不等于链路总流量。</p></html>'''
 
 

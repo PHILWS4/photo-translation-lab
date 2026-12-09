@@ -1,0 +1,43 @@
+{
+  "kind": "historical_development_diagnostic_not_auto_evaluation",
+  "batches": [
+    {
+      "batch_id": "iphone15pm-baseline-20261128-01",
+      "formal_records": 200,
+      "used_success_records": 159,
+      "excluded": {
+        "outcome:ERROR": 40,
+        "abnormal_conditions": 1
+      },
+      "source_trials_sha256": "bfcff319df14ded1355aceef3626d005e509049a6bccb9880a1c62767a46b5f2",
+      "image_count": 5,
+      "compared_image_plan_cells": 16,
+      "median_compute_relative_error": 0.3222109927197472,
+      "max_compute_relative_error": 0.8593658965880541
+    },
+    {
+      "batch_id": "iphone15pm-expanded-20261128-03",
+      "formal_records": 320,
+      "used_success_records": 320,
+      "excluded": {},
+      "source_trials_sha256": "173bd75999c88cffd66c98b38ac0488e66ab42e6ba2d81872cdebca6fb1e9f05",
+      "image_count": 8,
+      "compared_image_plan_cells": 32,
+      "median_compute_relative_error": 0.165299042087862,
+      "max_compute_relative_error": 0.5984230721290894
+    },
+    {
+      "batch_id": "formal-20261127-02",
+      "formal_records": 200,
+      "used_success_records": 160,
+      "excluded": {
+        "outcome:ERROR": 40
+      },
+      "source_trials_sha256": "dac9ea858032f6e53112f4f1f0a71906b006bfa5ad09c9035ed299dbf9d4c7e3",
+      "image_count": 5,
+      "compared_image_plan_cells": 16,
+      "median_compute_relative_error": 0.32061500681704413,
+      "max_compute_relative_error": 0.8482331232817526
+    }
+  ]
+}

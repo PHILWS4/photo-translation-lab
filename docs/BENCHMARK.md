@@ -2,6 +2,8 @@
 
 此入口复用 `PipelineRunner` 的真实 P/O/C/T 推理和计时边界，不使用模拟耗时，不改动模型或解码策略。它由开发工具启动；普通拍照/选图界面保持原用法。
 
+下一批独立图片的固定分组、来源和防混用流程见 [INDEPENDENT_DATASET.md](INDEPENDENT_DATASET.md)。校准与评测分开，试跑不混入正式重复统计。
+
 ## 准备与运行
 
 1. 用 Xcode 构建 `Release` 配置并安装到真实 iPhone。安装包版本由工程的 `MARKETING_VERSION` / `CURRENT_PROJECT_VERSION` 决定，不能只看旧 UI 或历史文档判断版本。
