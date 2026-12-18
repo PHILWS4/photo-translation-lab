@@ -1,5 +1,15 @@
 # 项目交接
 
+## 2026-12-18 Windows 指纹与 AUTO 验收准备
+
+远端基线 3006875。12 月 17 日回环两端使用同一份 CRLF 格式的 OCR 清单，未能发现其与手机指纹不同。现固定相关 JSON 使用 LF，下载脚本也按 LF 写入。保留 hf-mirror.com 来源后，/health 的模型字典与 build 8 一致。Python 3.12.16 校验模型通过，77 项测试通过，2 条依赖警告。重新运行 smoke，hello 和 menu 在四方案下分别一致，blank 均为 NO_TEXT。
+
+新增独立故障服务及[真机检查与对比计划](AUTO_CHECKS.md)。Windows 只验证了服务端故障响应。下一步由 Mac 端在匹配的 16 Pro 上检查选定后失败、模型不符和物理断网，保留每次 decision.json、ios-runs.jsonl 与服务访问记录。15 Pro Max 未校准。未启动性能批次，未证明 AUTO 加速。
+
+## 2026-12-17 Windows 本机验证
+
+基于 3006875，在 Windows x64 使用 Python 3.12.16 和 requirements.lock.txt。Git 检出时须保留 models/translation 下 JSON 的 LF 换行以匹配 SHA256。本机已通过 .git/info/attributes 设置。翻译文件和三份 OCR 权重校验通过，pytest 74 项通过，2 条警告。127.0.0.1:8765 的 /health 返回 ready。scripts/smoke.py 在 hello、menu 上验证了四种真实路径的阶段位置和译文一致性，blank 四种路径均返回 NO_TEXT。验证仅覆盖本机回环。下一步如需手机联调，另行验证局域网连通性和真机请求。
+
 更新日期：2026-12-09。当前源码版本 0.3.0 / build 8（AUTO 开发原型，16 Pro 三项基础功能验收通过，性能未验收）；16 Pro 中期批次为 Release / build 4，15 Pro Max 新批次为 Release / build 5。build 5 仅将写死的批量设备标签改为中性标签，并更新构建号；build 6/7 未改生产模型与四方案推理。真实机型仍逐条记录在 device_hardware 中。
 
 ## 12 月 9 日 AUTO 基础验收版本发布

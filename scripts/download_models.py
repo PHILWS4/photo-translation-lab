@@ -21,4 +21,4 @@ def get(name):
  print(name,item['size'],flush=True);return item
 if __name__=='__main__':
  with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex: records=list(ex.map(get,FILES))
- (ROOT/'models/translation/manifest.json').write_text(json.dumps({'repository':'Xenova/opus-mt-en-zh','revision':REV,'download_endpoint':ENDPOINT,'files':records},indent=2))
+ (ROOT/'models/translation/manifest.json').write_text(json.dumps({'repository':'Xenova/opus-mt-en-zh','revision':REV,'download_endpoint':ENDPOINT,'files':records},indent=2),encoding='utf-8',newline='\n')

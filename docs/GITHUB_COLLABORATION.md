@@ -25,12 +25,14 @@
 
 > 我是本项目的另一位同学，使用 Windows。请先阅读 AGENTS.md、README.md、docs/HANDOFF.md 和 docs/GITHUB_COLLABORATION.md，再检查代码。先在单独分支验证 Python 后端环境，逐步解释操作。不要把 Mac 测试当成 Windows 验证，不要修改已固定的模型、样例、划分和计时口径。先完成依赖安装、模型校验和现有测试，记录结果与阻塞项；不要开始 iOS S0 或动态调度的新功能。结束时更新交接说明，列出改动和未完成项。
 
-## 3. Windows 后端候选启动流程（尚未实机验证）
+## 3. Windows 后端启动流程（已验证本机回环）
 
 先安装 Python 3.12（64 位），在仓库根目录打开 PowerShell。以下路径不依赖激活脚本，不需要更改 PowerShell 执行策略。
 
 ```powershell
 py -3.12 -m venv .venv
+$env:PYTHONUTF8="1"
+$env:MODEL_ENDPOINT="https://hf-mirror.com"
 .\.venv\Scripts\python.exe -m pip install -r requirements.lock.txt
 curl.exe --version
 .\.venv\Scripts\python.exe scripts/download_models.py
@@ -49,7 +51,9 @@ $env:PYTHONPATH="."
 .\.venv\Scripts\python.exe scripts/smoke.py
 ```
 
-这些是 Windows 验证步骤，不是已通过的结论。不要运行 `make_samples.py` 覆盖共享样例：不同字体会改变图片及哈希。不要运行 `prepare_ios_ocr.py` 试图在 Windows 编译 iPhone App。依赖有问题时保留错误信息给 Codex 分析，不直接删除锁文件或升级所有包。
+Windows x64 已验证后端和命令行客户端。第二个窗口也请设置 `$env:PYTHONUTF8="1"`。保留原样例和锁文件，iOS 编译仍需 Mac。
+
+build 8 校准配置使用镜像下载时生成的清单。下载地址也参与清单哈希，换源后即使权重相同，指纹也可能不同。运行 `python -m pytest` 时请使用项目虚拟环境。若指纹测试失败，检查下载来源与 `git ls-files --eol models ios/PhotoTranslationLab/auto-profile.json`，清单和配置应为 w/lf。旧工作区先保留本地修改，可在新克隆中复验。请勿修改校准配置来绕过检查。
 
 ## 4. 每次接力的固定步骤
 

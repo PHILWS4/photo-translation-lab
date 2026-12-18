@@ -12,7 +12,7 @@
 
 原开发 Mac 已准备的环境位于 `.venv`，模型位于 `models/translation`。新克隆的仓库不含这些环境和模型，须先完成下方迁移步骤。无需购买云服务或填写 API Key。
 
-**两人协作入口：[交接状态](docs/HANDOFF.md) · [GitHub 新手教程及 Windows 环境验证](docs/GITHUB_COLLABORATION.md)。** Windows 后端尚未验证；iOS 构建与真机测试继续在 Mac 上完成。
+**两人协作入口：[交接状态](docs/HANDOFF.md) · [GitHub 新手教程及 Windows 环境验证](docs/GITHUB_COLLABORATION.md)。** Windows 后端回环已验证。与 build 8 联调时请使用与原清单一致的镜像来源，参见 [AUTO 验收方案](docs/AUTO_CHECKS.md)。iOS 构建与真机测试继续在 Mac 上完成。
 
 1. 双击 `启动服务器.command`，保留该终端窗口。出现 `Application startup complete` 后表示就绪。
 2. 双击 `运行四种方案.command`，按提示选择默认样例或输入图片路径。
