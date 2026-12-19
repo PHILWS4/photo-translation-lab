@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-18",
+  "app_build": "8",
+  "device_hardware": "iPhone17,1",
+  "os_version": "27.2.1",
+  "scope": "Two single-sample AUTO functional checks; not performance evaluation",
+  "status": "BASIC_FUNCTIONAL_CHECKS_PASSED",
+  "profile_sha256": "e203cb0d6bae621af87fd4fe75eee2938430b0d79d34748545c43e3f6898bc08",
+  "input": "bundled original Hello PNG; outside calibration byte-size range",
+  "runs": [
+    {
+      "scenario": "server_reachable",
+      "recorded_at_utc": "2026-12-18T12:58:32Z",
+      "selected": "S3",
+      "actual_mode": "S3",
+      "status": "SUCCESS",
+      "decision_ms": 1051.8467081710696,
+      "pipeline_duration_ms": 1654.6570830978453,
+      "total_to_result_ms": 2728.990999981761,
+      "health_samples_ms": [
+        78.53408344089985,
+        13.027666602283716,
+        9.5809584017843
+      ],
+      "pipeline_upload_body_bytes": 10665,
+      "decision_sha256": "a0e42f34d143c1822a8a6f6b1b5ebcbc733cf8dfbacd07cca759cd2917522568",
+      "pipeline_log_sha256": "85a49300450918025aeee8093945f8a57ef05583546418b66f3e8909e55dc226",
+      "checks": "decision/formula/task_id/input/models/stages/network/timing/device_states passed"
+    },
+    {
+      "scenario": "no_server_address",
+      "recorded_at_utc": "2026-12-18T12:59:59Z",
+      "selected": "S0",
+      "actual_mode": "S0",
+      "status": "SUCCESS",
+      "decision_ms": 807.76183353737,
+      "pipeline_duration_ms": 515.9994584973902,
+      "total_to_result_ms": 1339.5869168452919,
+      "health_samples_ms": [],
+      "pipeline_upload_body_bytes": 0,
+      "decision_sha256": "fbad5cff3a7041e437c84656617e4ef2816f44b4c3a4f79c506e55c20901a7ef",
+      "pipeline_log_sha256": "69b4f3b22f05b63a2a2e270bfc4549cd77569d9c494737cd5b1ac6d8e5e04366",
+      "checks": "decision/formula/task_id/input/models/stages/network/timing/device_states passed"
+    }
+  ],
+  "all_before_after_states": "active/nominal/not low-power",
+  "post_selection_execution_failure_tested": false,
+  "physical_airplane_mode_tested": false,
+  "model_mismatch_on_device_tested": false,
+  "speedup_validated": false,
+  "held_out_evaluation_used": false,
+  "limitations": [
+    "No-server-address run does not prove physical disconnection.",
+    "Both runs used the same small functional sample; no latency superiority or translation accuracy conclusion.",
+    "USB connected; physical HTTP path not independently identified.",
+    "Per-task selection only; no mid-pipeline migration."
+  ]
+}

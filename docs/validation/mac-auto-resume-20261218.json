@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-18",
+  "base_commit": "c81d8d5",
+  "scope": "Mac integration and renewed signing; no new phone run",
+  "python_tests_passed": 77,
+  "dependency_warnings": 2,
+  "fixed_models_verified": true,
+  "release_build": "passed",
+  "codesign_verification": "passed",
+  "hello_png_bytes": "verified",
+  "profile_creation_utc": "2026-12-18T08:13:45Z",
+  "profile_expiration_utc": "2026-12-25T08:13:45Z",
+  "app_executable_sha256": "656382e3ee9ce6c135695911d9a6e5a20a8e2f2a5ed26cb1481bc950a9228d10",
+  "new_device_installation": false,
+  "new_device_fault_checks": false,
+  "note": "Waiting for iPhone 16 Pro cable connection; colleague branch integrated locally, origin/main still 3006875."
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-18",
+  "report_pages": 12,
+  "demo_pages": 2,
+  "renderer": "Microsoft Word local PDF export; bundled LibreOffice produced invalid CJK glyphs",
+  "visual_review": "All 12 report pages and 2 demo pages reviewed; corrected image paragraph on page 3; remaining 11 pages pixel identical",
+  "fixed_formal_trials": 720,
+  "new_demo_checks": 2,
+  "new_performance_trials": 0,
+  "auto_speedup_validated": false,
+  "rehearsals_completed_by_agent": 0,
+  "source_commit": "c81d8d5",
+  "github_pushed": false
+}
