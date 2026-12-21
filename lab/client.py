@@ -9,8 +9,10 @@ class Client:
   self.url=url.rstrip('/');self.http=httpx.Client(timeout=timeout,trust_env=False);self.engines=Engines()
  def close(self):self.http.close()
  def run(self,path,mode):
+  return self.run_bytes(Path(path).read_bytes(),mode)
+ def run_bytes(self,data,mode,*,persist=True):
   if mode not in MODES:raise ValueError('未知方案')
-  data=Path(path).read_bytes();task=str(uuid.uuid4());trace=[];up=down=0;request_ms=0;remote=None;started=time.perf_counter()
+  task=str(uuid.uuid4());trace=[];up=down=0;request_ms=0;remote=None;started=time.perf_counter()
   try:
    if mode=='S0':result=run_image(self.engines,data,'P','client');trace=result['trace']
    else:
@@ -39,6 +41,7 @@ class Client:
    record={'task_id':task,'mode':mode,'status':'ERROR','duration_ms':(time.perf_counter()-started)*1000,'trace':trace,'request_ms':request_ms,'upload_body_bytes':up,'download_body_bytes':down,'error':str(e),'execution_environment':'desktop-loopback-not-mobile'};output=record
   record['recorded_at_utc']=datetime.now(timezone.utc).isoformat()
   output['recorded_at_utc']=record['recorded_at_utc']
+  if not persist:return output
   # Do not persist original text in measurement logs.
   (ROOT/'results').mkdir(exist_ok=True)
   with (ROOT/'results/runs.jsonl').open('a') as f:f.write(json.dumps(record,ensure_ascii=False)+'\n')

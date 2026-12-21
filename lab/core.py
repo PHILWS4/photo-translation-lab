@@ -72,14 +72,19 @@ class Engines:
 def organize(blocks):
  # First version supports ordinary single-column text. Keep OCR order and traceable line IDs.
  return [{'segment_id':str(i),'source_block_ids':[b['block_id']],'text':b['text'].strip()} for i,b in enumerate(blocks) if b['text'].strip()]
-def run_image(engines,data,start,location):
+def run_image(engines,data,start,location,*,sentence_mode=False):
  trace=[]
  if start=='P':
   with measured(trace,'P',location):data=preprocess(data)
  elif start!='O':raise PipelineError('起始阶段只能为 P 或 O')
  with measured(trace,'O',location):blocks=engines.recognize(data)
- with measured(trace,'C',location):segments=organize(blocks)
- with measured(trace,'T',location):translated=engines.translate(segments) if segments else []
+ with measured(trace,'C',location):
+  if sentence_mode:
+   from .sentences import sentences,translation_input
+   segments=sentences(blocks)
+   inputs=[translation_input(s) for s in segments]
+  else:inputs=segments=organize(blocks)
+ with measured(trace,'T',location):translated=engines.translate(inputs) if inputs else []
  return {'status':'SUCCESS' if segments else 'NO_TEXT','blocks':blocks,'segments':segments,'translations':translated,'trace':trace}
 def fingerprint():
  p=ROOT/'models/translation/manifest.json'

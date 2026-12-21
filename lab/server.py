@@ -3,7 +3,13 @@ import json,time,threading
 from typing import Literal
 from fastapi import FastAPI,UploadFile,File,Form,HTTPException
 from pydantic import BaseModel,Field,ConfigDict
-from .core import Engines,PipelineError,MAX_BYTES,run_image,measured,fingerprint
+from .core import Engines,PipelineError,MAX_BYTES,run_image,measured,fingerprint as base_fingerprint
+import os
+SENTENCES=os.environ.get('PHOTO_LAB_SENTENCES')=='1'
+def fingerprint():
+ model=base_fingerprint()
+ if SENTENCES:model['organization']='sentence-v1'
+ return model
 engines=Engines();lock=threading.Lock()
 @asynccontextmanager
 async def lifespan(app):
@@ -29,7 +35,7 @@ def image(file:UploadFile=File(...),task_id:str=Form(...),start:Literal['P','O']
  try:
   with lock:
    wait=(time.perf_counter()-entered)*1000
-   result=run_image(engines,data,start,'server')
+   result=run_image(engines,data,start,'server',sentence_mode=SENTENCES)
   return {**result,'task_id':task_id,'queue_wait_ms':wait,'model':fingerprint()}
  except PipelineError as e:raise HTTPException(422,str(e)) from e
 @app.post('/v1/translate')
