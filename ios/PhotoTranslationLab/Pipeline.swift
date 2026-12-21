@@ -49,6 +49,107 @@ struct Translation: Codable {
     let segment_id: String
     let text: String
 }
+
+// English signs and single-column text. Keep source IDs in visual reading order.
+enum SentenceLayout {
+    private struct Line {
+        var text: String
+        var ids: [String]
+        let left: Double
+        var right: Double
+        let y: Double
+        let height: Double
+        let angle: Double
+        init(_ block: TextBlock) {
+            text = block.text.trimmingCharacters(in: .whitespacesAndNewlines)
+            ids = [block.block_id]
+            let p = block.polygon
+            guard p.count == 4, p.allSatisfy({ $0.count == 2 && $0.allSatisfy({ $0.isFinite }) }) else {
+                left = 0; right = 0; y = 0; height = 0; angle = 0; return
+            }
+            let xs = p.map { $0[0] }
+            left = xs.min()!; right = xs.max()!
+            y = p.reduce(0.0) { $0 + $1[1] } / 4
+            let theta = atan2(p[1][1]-p[0][1], p[1][0]-p[0][0])
+            angle = theta
+            let h1 = hypot(p[3][0]-p[0][0], p[3][1]-p[0][1])
+            let h2 = hypot(p[2][0]-p[1][0], p[2][1]-p[1][1])
+            height = abs(theta) > 0.65 ? 0 : (h1+h2)/2
+        }
+        var terminal: Bool { text.last.map { ".!?:;".contains($0) } ?? false }
+        func sameRow(_ b: Line) -> Bool {
+            let h = min(height,b.height)
+            return h > 0 && abs(y-b.y) <= 0.48*h && abs(angle-b.angle) < 0.2 && max(height,b.height) <= 1.6*h
+        }
+        func continues(_ b: Line) -> Bool {
+            let h = min(height,b.height)
+            let overlap = min(right,b.right)-max(left,b.left)
+            let offset = abs((left+right)-(b.left+b.right))/2
+            guard h > 0, !terminal, abs(angle-b.angle) <= 0.21, max(height,b.height) <= 1.45*h,
+                  b.y-y >= 0.55*h, b.y-y <= 2.35*h,
+                  overlap >= 0.5*min(right-left,b.right-b.left), min(abs(left-b.left),offset) <= 1.35*h,
+                  !["NOTICE","WARNING","CAUTION","DANGER","INFORMATION"].contains(text.uppercased()),
+                  b.text.range(of: #"(?i)^(?:\d+[.)]|[•*–-]|(?:mon|tue|wed|thu|fri|sat|sun)\b)"#, options:.regularExpression) == nil,
+                  text.range(of: #"(?i)\d\s*(?:am|pm)\b"#, options:.regularExpression) == nil else { return false }
+            let words = text.split(whereSeparator: { $0.isWhitespace })
+            let links = ["and","or","the","a","of","for","to","in","on","by","with"]
+            return b.text.first?.isLowercase == true || text.hasSuffix(",") || text.hasSuffix("-")
+                || links.contains(words.last?.lowercased() ?? "")
+                || (words.count <= 5 && SentenceLayout.caps(text) && SentenceLayout.caps(b.text))
+        }
+    }
+    private static func caps(_ text: String) -> Bool {
+        text == text.uppercased() && text != text.lowercased()
+    }
+    static func arrange(_ blocks: [TextBlock]) -> [TextSegment] {
+        var rows = [[Line]]()
+        for box in blocks.map(Line.init) where !box.text.isEmpty {
+            if rows.last?.first?.sameRow(box) == true {
+                let i = rows.count-1
+                rows[i].append(box)
+            } else { rows.append([box]) }
+        }
+        var lines = [Line]()
+        for row in rows {
+            var current: Line?
+            for box in row.sorted(by: { $0.left < $1.left }) {
+                if var a = current, !a.terminal, box.left-a.right <= 2*min(a.height,box.height),
+                   a.text.count+box.text.count < 200 {
+                    a.text += " " + box.text; a.ids += box.ids; a.right = max(a.right,box.right)
+                    current = a
+                } else {
+                    if let a = current { lines.append(a) }
+                    current = box
+                }
+            }
+            if let a = current { lines.append(a) }
+        }
+        var result = [TextSegment]()
+        var count = 0
+        for (i, line) in lines.enumerated() {
+            if i > 0, count < 6, lines[i-1].continues(line), let last = result.last,
+               last.text.count+line.text.count < 200 {
+                let join = last.text.hasSuffix("-") && line.text.first?.isLowercase == true
+                let prefix = join ? String(last.text.dropLast()) : last.text + " "
+                result[result.count-1] = TextSegment(segment_id:last.segment_id,
+                    source_block_ids:last.source_block_ids + line.ids, text:prefix + line.text)
+                count += 1
+            } else {
+                result.append(TextSegment(segment_id:String(result.count),source_block_ids:line.ids,text:line.text))
+                count = 1
+            }
+        }
+        return result
+    }
+    static func modelInput(_ segment: TextSegment) -> TextSegment {
+        var text = segment.text
+        if text.contains(" "), caps(text), !text.contains(where: { $0.isNumber }) {
+            text = text.prefix(1).uppercased() + text.dropFirst().lowercased()
+        }
+        if text.contains(" "), text.count < 200, text.last?.isLetter == true { text += "." }
+        return TextSegment(segment_id:segment.segment_id,source_block_ids:segment.source_block_ids,text:text)
+    }
+}
 struct ServerResult: Codable {
     let task_id: String
     let status: String
@@ -189,6 +290,25 @@ actor PipelineRunner {
         config.requestCachePolicy = .reloadIgnoringLocalCacheData
         session = URLSession(configuration: config)
     }
+    // Batch-only warm-engine comparison. Keep the interactive AUTO entry unchanged.
+    func benchmarkDecision(_ profile: AutoProfile, address: String, started: Double) async throws -> AutoDecision {
+        let ocr = try? await local.prepareOCR()
+        let translation = try? await local.prepareTranslation()
+        var probes: [Double] = []
+        for _ in 0..<3 {
+            try Task.checkCancellation()
+            let begin = ProcessInfo.processInfo.systemUptime
+            guard let reply = try? await health(address), reply.model == profile.model else { break }
+            probes.append((ProcessInfo.processInfo.systemUptime - begin) * 1000)
+        }
+        try Task.checkCancellation()
+        return try AutoPolicy.choose(profile, healthMS: probes.count == 3 ? probes.sorted()[1] : nil,
+            serverMatches: probes.count == 3,
+            localOCR: ocr?["ocr_manifest_sha256"] == profile.model["ocr_manifest_sha256"] && ocr != nil,
+            localTranslation: translation != nil && translation?["translation_manifest_sha256"] == profile.model["translation_manifest_sha256"]
+                && translation?["translation_execution"] == profile.model["translation_execution"],
+            decisionMS: (ProcessInfo.processInfo.systemUptime - started) * 1000)
+    }
     private func endpoint(_ address: String, _ path: String) throws -> URL {
         guard let url = URL(string: address.trimmingCharacters(in: .whitespacesAndNewlines)),
               let scheme = url.scheme, ["http", "https"].contains(scheme),
@@ -237,7 +357,7 @@ actor PipelineRunner {
         try file.seekToEnd(); try file.write(contentsOf: data)
         return url
     }
-    func run(data: Data, mode: Partition, address: String, environment: String, deviceLabel: String = "") async throws -> RunOutput {
+    func run(data: Data, mode: Partition, address: String, environment: String, deviceLabel: String = "", sentenceMode: Bool = false) async throws -> RunOutput {
         let now = { ProcessInfo.processInfo.systemUptime }
         var system = utsname(); uname(&system)
         let capacity = MemoryLayout.size(ofValue: system.machine)
@@ -277,7 +397,7 @@ actor PipelineRunner {
                 let ocrStart = now(); localBlocks = try await local.recognize(payload)
                 record.trace.append(StageMetric(stage: "O", location: "client", duration_ms: (now()-ocrStart)*1000))
                 let organizeStart = now()
-                segments = localBlocks.enumerated().compactMap { index, block in
+                segments = sentenceMode ? SentenceLayout.arrange(localBlocks) : localBlocks.enumerated().compactMap { index, block in
                     let text = block.text.trimmingCharacters(in: .whitespacesAndNewlines)
                     return text.isEmpty ? nil : TextSegment(segment_id: String(index), source_block_ids: [block.block_id], text: text)
                 }
@@ -294,7 +414,8 @@ actor PipelineRunner {
             // S0 ends before any URL validation, health check or HTTP operation.
             if mode == .S0 {
                 let translationStart = now()
-                translations = try await local.translate(segments)
+                if sentenceMode { record.model["organization"] = "sentence-v1" }
+                translations = try await local.translate(sentenceMode ? segments.map(SentenceLayout.modelInput) : segments)
                 record.trace.append(StageMetric(stage: "T", location: "client", duration_ms: (now()-translationStart)*1000))
                 guard translations.map(\.segment_id) == segments.map(\.segment_id) else {
                     throw LabError.message("本地译文句段 ID 不匹配。")
@@ -317,7 +438,8 @@ actor PipelineRunner {
             if mode == .S2 {
                 struct Item: Encodable { let segment_id: String; let text: String }
                 struct Request: Encodable { let task_id: String; let source_lang = "en"; let target_lang = "zh"; let segments: [Item] }
-                body = try JSONEncoder().encode(Request(task_id: record.task_id, segments: segments.map { Item(segment_id: $0.segment_id, text: $0.text) }))
+                let inputs = sentenceMode ? segments.map(SentenceLayout.modelInput) : segments
+                body = try JSONEncoder().encode(Request(task_id: record.task_id, segments: inputs.map { Item(segment_id: $0.segment_id, text: $0.text) }))
                 contentType = "application/json"; record.request_path = "v1/translate"
             } else {
                 (body, contentType) = multipart(payload, task: record.task_id, start: mode == .S1 ? "O" : "P")
@@ -344,6 +466,7 @@ actor PipelineRunner {
                 throw LabError.message("服务器返回的计算位置或状态不符合所选划分。")
             }
             if mode != .S2 { segments = result.segments ?? [] }
+            if mode == .S2 && sentenceMode { record.model["organization"] = "sentence-v1" }
             translations = result.translations
             guard segments.map(\.segment_id) == translations.map(\.segment_id) else {
                 throw LabError.message("原文和译文的句段 ID 不匹配。")

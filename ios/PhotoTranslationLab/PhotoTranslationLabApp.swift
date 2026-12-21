@@ -11,6 +11,7 @@ struct ContentView: View {
     @AppStorage("serverAddress") private var address = ""
     @AppStorage("deviceLabel") private var deviceLabel = ""
     @State private var mode: Partition = .S3
+    @AppStorage("sentenceMode") private var sentenceMode = true
     @State private var imageData: Data?
     @State private var imageName = "尚未选择图片"
     @State private var photo: PhotosPickerItem?
@@ -92,7 +93,10 @@ struct ContentView: View {
                     Picker("方案", selection: $mode) {
                         ForEach(Partition.allCases) { p in Text(p.title).tag(p).disabled(!p.available) }
                     }.pickerStyle(.inline)
-                    Text("S0 在手机完成识别与翻译，无需服务器；S2 只上传文字。正式实验前仍需核对预处理一致性。")
+                    if mode == .S0 || mode == .S2 {
+                        Toggle("按整句翻译", isOn: $sentenceMode)
+                    }
+                    Text("S0 在手机完成翻译，S2 只上传文字。S1 和 S3 的分句方式由服务器决定。")
                         .font(.caption).foregroundStyle(.secondary)
                     Button {
                         guard let imageData else { return }
@@ -101,7 +105,7 @@ struct ContentView: View {
                         Task {
                             defer { busy = false }
                             do {
-                                let result = try await runner.run(data: imageData, mode: chosen, address: server, environment: environment, deviceLabel: deviceLabel)
+                                let result = try await runner.run(data: imageData, mode: chosen, address: server, environment: environment, deviceLabel: deviceLabel, sentenceMode: sentenceMode)
                                 output = result; logURL = result.logURL
                                 message = result.measurement.status == "NO_TEXT" ? "已处理，未发现文字。" : "处理完成"
                             } catch {
