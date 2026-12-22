@@ -4,3 +4,4 @@
 models/ocr-manifest.json text eol=lf
 models/translation/*.json text eol=lf
 ios/PhotoTranslationLab/auto-profile.json text eol=lf
+ios/PhotoTranslationLab/auto-profile-15pm.json text eol=lf

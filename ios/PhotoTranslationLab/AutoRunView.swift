@@ -70,12 +70,19 @@ struct AutoRunView: View {
             log["before_application_state"]=UIApplication.shared.applicationState.rawValue
             log["before_low_power_mode"]=ProcessInfo.processInfo.isLowPowerModeEnabled
             try checkState(); _ = try ImageInput.source(data)
-            guard let file=Bundle.main.url(forResource:"auto-profile",withExtension:"json") else { throw LabError.message("缺少 AUTO 校准配置。") }
-            let bytes=try Data(contentsOf:file)
-            let profile=try JSONDecoder().decode(AutoProfile.self,from:bytes);try profile.validate()
             var system=utsname();uname(&system)
             let machineSize=MemoryLayout.size(ofValue:system.machine)
             let hardware=withUnsafePointer(to:&system.machine){p in p.withMemoryRebound(to:CChar.self,capacity:machineSize){String(cString:$0)}}
+            let resource: String
+            switch hardware {
+            case "iPhone16,2": resource = "auto-profile-15pm"
+            case "iPhone17,1": resource = "auto-profile"
+            default: throw LabError.message("当前机型尚未校准，建议手动选择 S3。")
+            }
+            log["profile_resource"] = resource
+            guard let file=Bundle.main.url(forResource:resource,withExtension:"json") else { throw LabError.message("缺少 AUTO 校准配置。") }
+            let bytes=try Data(contentsOf:file)
+            let profile=try JSONDecoder().decode(AutoProfile.self,from:bytes);try profile.validate()
             guard hardware == profile.hardware, environment == profile.environment else { throw LabError.message("此 AUTO 配置不适用于当前机型或系统，需要单独校准。") }
             log["profile_sha256"]=SHA256.hash(data:bytes).map{String(format:"%02x",$0)}.joined()
             log["calibration_source_phase"]=profile.source_phase;log["calibration_batch"]=profile.source_batch

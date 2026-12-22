@@ -9,7 +9,12 @@ import Foundation
   let offline=try pick(nil);assert(offline.selected == "S0")
   let mismatch=try pick(10,false);assert(mismatch.selected == "S0")
   let unavailable=try pick(nil,true,false,false);assert(unavailable.selected == nil)
-  let fast=try pick(0.001);assert(fast.selected != "S0")
+  let fast=try pick(0.001)
+  let expectedFast=profile.plans.map { mode,p -> (String,Double) in
+   let network = mode == "S0" ? 0.0 : 0.001 * (1 + p.request_residual_ms / p.reference_health_ms)
+   return (mode,p.outside_http_ms + p.server_ms + network)
+  }.min { a,b in a.1 == b.1 ? a.0 < b.0 : a.1 < b.1 }
+  assert(fast.selected == expectedFast?.0)
   let slow=try pick(1e9);assert(slow.selected == "S0")
   let remote=try pick(1,true,false,false);assert(["S1","S3"].contains(remote.selected!))
   let first=try pick(5)

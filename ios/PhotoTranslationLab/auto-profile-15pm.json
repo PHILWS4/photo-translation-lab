@@ -1,0 +1,51 @@
+{
+  "version": "auto-health-ratio-dev-v1",
+  "source_phase": "pilot",
+  "source_batch": "win15-cal-01",
+  "source_sha256": "8e1fb846ae8637bcf6a90e6645920c75d57b592b4b52e63f0713d3eb7315d208",
+  "hardware": "iPhone16,2",
+  "environment": "ios-physical-device-27.2.1",
+  "model": {
+    "decoding": "greedy-no-cache-128-v1",
+    "ocr": "rapidocr-onnxruntime-1.4.4",
+    "ocr_manifest_sha256": "ed9e91e088a9cc5a2a9e1408bd41614ff28afc685212fda2a1cfb5793d74639b",
+    "preprocess": "exif-rgb-max1600-png-v1",
+    "translation": "Xenova/opus-mt-en-zh@046f55a",
+    "translation_execution": "cpu-unfused-deterministic-v1",
+    "translation_manifest_sha256": "63909f657650eb48451b76daf24b3f9ff9209b2f6f4fe45fbf9af3212c5fd9e1"
+  },
+  "plans": {
+    "S0": {
+      "outside_http_ms": 1275.1970416720724,
+      "server_ms": 0,
+      "request_residual_ms": 0,
+      "reference_health_ms": 0
+    },
+    "S1": {
+      "outside_http_ms": 89.84737499849871,
+      "server_ms": 2773.223,
+      "request_residual_ms": 549.5245416788366,
+      "reference_health_ms": 18.646958327735774
+    },
+    "S2": {
+      "outside_http_ms": 511.90187499742024,
+      "server_ms": 1310.407,
+      "request_residual_ms": 138.36254166287176,
+      "reference_health_ms": 45.65129165712278
+    },
+    "S3": {
+      "outside_http_ms": 0.9643333323765546,
+      "server_ms": 2242.362,
+      "request_residual_ms": 167.5621249932674,
+      "reference_health_ms": 26.673541666241363
+    }
+  },
+  "input_min": 93933,
+  "input_max": 547342,
+  "calibration_inputs": {
+    "ind26-n02": "9c4dfa1da36ff2567471a73029579210fdeb51607617f4be7832b8fa788c2d86",
+    "ind26-n18": "78809b5b9baf0a0075e392724366af37d1b5cc59c245cb5c585ac343a8b9f750",
+    "ind26-n21": "331897422f49a13a3c7ceb9d90dbabfcee2e7e54fa584684d891901b6eb64617"
+  },
+  "limitations": "Development median prior, conditional on successful runs. Health ratio is a heuristic, not bandwidth. No generalization or speedup claim."
+}

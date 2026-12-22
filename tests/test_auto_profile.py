@@ -3,6 +3,24 @@ from pathlib import Path
 import pytest
 import scripts.build_auto_profile as exporter
 
+@pytest.mark.parametrize("resource, hardware, batch", [
+    ("auto-profile-15pm", "iPhone16,2", "win15-cal-01"),
+    ("auto-profile", "iPhone17,1", "iphone16-independent-cal-pilot-20261208-05"),
+])
+def test_bundled_auto_profiles(resource, hardware, batch):
+    ios = Path(__file__).resolve().parents[1] / "ios"
+    app = ios / "PhotoTranslationLab"
+    profile = json.loads((app / f"{resource}.json").read_bytes())
+    assert profile["hardware"] == hardware
+    assert profile["environment"] == "ios-physical-device-27.2.1"
+    assert profile["source_batch"] == batch
+    assert set(profile["plans"]) == {"S0", "S1", "S2", "S3"}
+    assert profile["model"] == json.loads((app / "auto-profile.json").read_bytes())["model"]
+    project = (ios / "PhotoTranslationLab.xcodeproj/project.pbxproj").read_text(encoding="utf8").splitlines()
+    ref = next(line.split()[0] for line in project if f'path = "{resource}.json"' in line)
+    build = next(line.split()[0] for line in project if f"fileRef = {ref};" in line)
+    assert any("PBXResourcesBuildPhase" in line and build in line for line in project)
+
 @pytest.fixture
 def source(tmp_path,monkeypatch):
     rows=[]
