@@ -1,5 +1,9 @@
 # iPhone 接入与当前完成范围
 
+## Build 9 双机型 AUTO（待 Mac 编译安装）
+
+在 Mac 上按下文准备依赖，打开 ios/PhotoTranslationLab.xcodeproj，选择原 Team 和同一 Bundle ID，用 Release 覆盖安装，勿删除旧 App。iOS 27.2.1 下，iPhone 15 Pro Max 使用 auto-profile-15pm.json，16 Pro 使用 auto-profile.json。其他系统版本需另行校准。手动整句演示选择 S3 和 8766。AUTO 使用基准端口 8765，验收步骤见 [交接记录](HANDOFF.md)。下文为历史版本记录。
+
 更新时间：2026-12-09，iOS 应用版本 0.3.0，build 6 新增链路诊断，build 7 新增独立图像特征自检。实验设备为 iPhone 15 Pro Max 和 iPhone 16 Pro。不要把两台手机的测量混成一组；系统版本以每次日志为准。
 
 ## AUTO 开发原型（build 8，16 Pro 基础功能通过）
